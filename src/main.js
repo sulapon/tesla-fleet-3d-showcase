@@ -38,16 +38,116 @@ const AMBIENT_MODES = [
   { id: 'rainbow', label: '彩虹流動' },
 ];
 
+const PAINT_FINISHES = [
+  { id: 'auto', label: '預設質感' },
+  { id: 'metallic', label: '亮面金屬烤漆' },
+  { id: 'satin', label: '緞面消光' },
+  { id: 'matte', label: '極霧改色膜' },
+];
+
 const PAINT_COLORS = [
-  { id: 'stock', name: '原廠原色', hex: null, swatch: 'linear-gradient(135deg,#cbd5e1 0%,#475569 100%)' },
-  { id: 'white', name: '珍珠白', hex: 0xf1f5f9, metalness: 0.14, roughness: 0.22 },
-  { id: 'black', name: '純黑', hex: 0x14171d, metalness: 0.28, roughness: 0.20 },
-  { id: 'blue', name: '深海藍', hex: 0x1e40af, metalness: 0.56, roughness: 0.22 },
-  { id: 'red', name: '烈焰紅', hex: 0xb91c1c, metalness: 0.52, roughness: 0.20 },
-  { id: 'gray', name: '隱形灰', hex: 0x4b5563, metalness: 0.55, roughness: 0.25 },
-  { id: 'silver', name: '液態銀', hex: 0xa3abb5, metalness: 0.78, roughness: 0.20 },
-  { id: 'gold', name: '賽博金', hex: 0xb89b5e, metalness: 0.72, roughness: 0.26 },
-  { id: 'green', name: '霧面軍綠', hex: 0x3f533c, metalness: 0.26, roughness: 0.52 },
+  {
+    id: 'stock',
+    name: '原廠原色',
+    hex: null,
+    swatch: 'radial-gradient(circle at 32% 28%, #f1f5f9 0%, #94a3b8 48%, #334155 100%)',
+  },
+  {
+    id: 'white',
+    name: '珍珠白多層漆',
+    hex: 0xeef2f6,
+    metalness: 0.18,
+    roughness: 0.25,
+    clearcoat: 1.0,
+    clearcoatRoughness: 0.055,
+    envMapIntensity: 1.28,
+    iridescence: 0.18,
+    swatch: 'radial-gradient(circle at 32% 28%, #ffffff 0%, #e5ebf2 52%, #b8c2ce 100%)',
+  },
+  {
+    id: 'black',
+    name: '曜石黑',
+    hex: 0x0c0f14,
+    metalness: 0.34,
+    roughness: 0.24,
+    clearcoat: 1.0,
+    clearcoatRoughness: 0.045,
+    envMapIntensity: 1.65,
+    iridescence: 0.0,
+    swatch: 'radial-gradient(circle at 30% 26%, #4b5563 0%, #151922 44%, #05070a 100%)',
+  },
+  {
+    id: 'blue',
+    name: '深海金屬藍',
+    hex: 0x12326b,
+    metalness: 0.72,
+    roughness: 0.27,
+    clearcoat: 1.0,
+    clearcoatRoughness: 0.055,
+    envMapIntensity: 1.5,
+    iridescence: 0.12,
+    swatch: 'radial-gradient(circle at 30% 26%, #60a5fa 0%, #1d4ed8 38%, #0b1f48 100%)',
+  },
+  {
+    id: 'red',
+    name: '烈焰寶石紅',
+    hex: 0x8f1119,
+    metalness: 0.66,
+    roughness: 0.25,
+    clearcoat: 1.0,
+    clearcoatRoughness: 0.05,
+    envMapIntensity: 1.55,
+    iridescence: 0.1,
+    swatch: 'radial-gradient(circle at 30% 26%, #f87171 0%, #b91c1c 38%, #54090e 100%)',
+  },
+  {
+    id: 'gray',
+    name: '隱形鐵灰',
+    hex: 0x313842,
+    metalness: 0.78,
+    roughness: 0.27,
+    clearcoat: 0.96,
+    clearcoatRoughness: 0.065,
+    envMapIntensity: 1.48,
+    iridescence: 0.0,
+    swatch: 'radial-gradient(circle at 30% 26%, #94a3b8 0%, #475569 44%, #1e242c 100%)',
+  },
+  {
+    id: 'silver',
+    name: '快銀液態金屬',
+    hex: 0xb9c0c9,
+    metalness: 0.88,
+    roughness: 0.19,
+    clearcoat: 1.0,
+    clearcoatRoughness: 0.045,
+    envMapIntensity: 1.62,
+    iridescence: 0.08,
+    swatch: 'radial-gradient(circle at 30% 26%, #ffffff 0%, #cbd5e1 44%, #64748b 100%)',
+  },
+  {
+    id: 'gold',
+    name: '香檳賽博金',
+    hex: 0xc5a86c,
+    metalness: 0.86,
+    roughness: 0.23,
+    clearcoat: 0.82,
+    clearcoatRoughness: 0.09,
+    envMapIntensity: 1.52,
+    iridescence: 0.08,
+    swatch: 'radial-gradient(circle at 30% 26%, #fef08a 0%, #c8a45d 44%, #6b5324 100%)',
+  },
+  {
+    id: 'green',
+    name: '緞面軍綠',
+    hex: 0x324230,
+    metalness: 0.42,
+    roughness: 0.39,
+    clearcoat: 0.34,
+    clearcoatRoughness: 0.32,
+    envMapIntensity: 1.22,
+    iridescence: 0.0,
+    swatch: 'radial-gradient(circle at 30% 26%, #869b7f 0%, #42553f 48%, #1e281d 100%)',
+  },
 ];
 
 const LIGHT_PRESETS = [
@@ -211,7 +311,8 @@ const state = {
   ambientMode: 'static', // 'static' | 'breathe' | 'rainbow'
   ambientIntensity: 1.6, // 0.2 ~ 3.0
   paintId: 'stock',
-  customPaintHex: '#3b82f6',
+  paintFinish: 'auto',
+  customPaintHex: '#1e40af',
   lightPresetId: 'soft',
   lightLevel: 1.15,
   drawerOpen: false,
@@ -572,15 +673,72 @@ function getVehicleRig(meta) {
 }
 
 function getActivePaintSpec() {
+  let base;
   if (state.paintId === 'custom') {
-    return {
+    base = {
       name: `自訂 ${state.customPaintHex.toUpperCase()}`,
       hex: parseInt(state.customPaintHex.slice(1), 16),
-      metalness: 0.45,
-      roughness: 0.24,
+      metalness: 0.62,
+      roughness: 0.26,
+      clearcoat: 1.0,
+      clearcoatRoughness: 0.055,
+      envMapIntensity: 1.48,
+      iridescence: 0.08,
+    };
+  } else {
+    base = PAINT_COLORS.find((c) => c.id === state.paintId) || PAINT_COLORS[0];
+  }
+  const f = state.paintFinish || 'auto';
+  if (f === 'auto') return base;
+  if (f === 'metallic') {
+    return {
+      ...base,
+      metalness: base.hex !== null ? Math.max(base.metalness ?? 0.5, 0.78) : 0.78,
+      roughness: 0.21,
+      clearcoat: 1.0,
+      clearcoatRoughness: 0.045,
+      envMapIntensity: 1.62,
+      iridescence: Math.max(base.iridescence ?? 0, 0.12),
     };
   }
-  return PAINT_COLORS.find((c) => c.id === state.paintId) || PAINT_COLORS[0];
+  if (f === 'satin') {
+    return {
+      ...base,
+      metalness: base.hex !== null ? Math.max(base.metalness ?? 0.4, 0.55) : 0.55,
+      roughness: 0.36,
+      clearcoat: 0.38,
+      clearcoatRoughness: 0.28,
+      envMapIntensity: 1.25,
+      iridescence: 0.0,
+    };
+  }
+  return {
+    ...base,
+    metalness: 0.22,
+    roughness: 0.56,
+    clearcoat: 0.08,
+    clearcoatRoughness: 0.55,
+    envMapIntensity: 0.92,
+    iridescence: 0.0,
+  };
+}
+
+function toPhysicalPaintMaterial(srcMat) {
+  const pm = new THREE.MeshPhysicalMaterial({
+    name: srcMat.name,
+    color: srcMat.color ? srcMat.color.clone() : new THREE.Color(0xffffff),
+    metalness: srcMat.metalness ?? 0.5,
+    roughness: srcMat.roughness ?? 0.3,
+    map: srcMat.map || null,
+    transparent: srcMat.transparent,
+    opacity: srcMat.opacity,
+    depthWrite: srcMat.depthWrite,
+    side: srcMat.side,
+    emissive: srcMat.emissive ? srcMat.emissive.clone() : new THREE.Color(0x000000),
+    emissiveIntensity: srcMat.emissiveIntensity ?? 0,
+    reflectivity: 0.9,
+  });
+  return pm;
 }
 
 function isExteriorPaintMaterial(name) {
@@ -681,13 +839,48 @@ function applyMaterials() {
     if (!mesh.visible) continue;
 
     const updated = origs.map((m) => {
-      const c = m.clone();
-      if (paintSpec.hex !== null && isExteriorPaintMaterial(c.name)) {
-        c.map = null;
-        c.color.setHex(paintSpec.hex);
-        if (c.name === 'ss_dark') c.color.multiplyScalar(0.84);
-        c.metalness = paintSpec.metalness;
-        c.roughness = paintSpec.roughness;
+      const isPaint = isExteriorPaintMaterial(m.name);
+      const c = isPaint ? toPhysicalPaintMaterial(m) : m.clone();
+      if (isPaint) {
+        if (paintSpec.hex !== null) {
+          c.map = null;
+          c.color.setHex(paintSpec.hex);
+          if (c.name === 'ss_dark') c.color.multiplyScalar(0.82);
+          else if (c.name === 'ss_door') c.color.multiplyScalar(1.03);
+          c.metalness = paintSpec.metalness;
+          c.roughness = paintSpec.roughness;
+          c.clearcoat = paintSpec.clearcoat;
+          c.clearcoatRoughness = paintSpec.clearcoatRoughness;
+          c.envMapIntensity = paintSpec.envMapIntensity;
+          c.iridescence = paintSpec.iridescence || 0;
+          c.iridescenceIOR = 1.32;
+        } else {
+          // Upgrade stock paint / stainless steel with subtle realistic clearcoat & env reflection
+          if (c.name === 'paint') {
+            c.clearcoat = state.paintFinish === 'matte' ? 0.08 : state.paintFinish === 'satin' ? 0.35 : 0.95;
+            c.clearcoatRoughness = state.paintFinish === 'matte' ? 0.55 : state.paintFinish === 'satin' ? 0.28 : 0.06;
+            c.envMapIntensity = state.paintFinish === 'matte' ? 0.95 : 1.42;
+            if (state.paintFinish !== 'auto') {
+              c.metalness = paintSpec.metalness;
+              c.roughness = paintSpec.roughness;
+            }
+          } else {
+            // Cybertruck stainless steel
+            if (state.paintFinish === 'auto') {
+              c.metalness = 0.88;
+              c.roughness = 0.24;
+              c.clearcoat = 0.25;
+              c.clearcoatRoughness = 0.28;
+              c.envMapIntensity = 1.42;
+            } else {
+              c.metalness = paintSpec.metalness;
+              c.roughness = paintSpec.roughness;
+              c.clearcoat = paintSpec.clearcoat;
+              c.clearcoatRoughness = paintSpec.clearcoatRoughness;
+              c.envMapIntensity = paintSpec.envMapIntensity;
+            }
+          }
+        }
         c.needsUpdate = true;
       }
       if (c.name === 'ambient') {
@@ -706,6 +899,11 @@ function applyMaterials() {
       }
       return c;
     });
+    const oldMat = mesh.material;
+    const oldMats = Array.isArray(oldMat) ? oldMat : [oldMat];
+    for (const om of oldMats) {
+      if (om && !origs.includes(om) && typeof om.dispose === 'function') om.dispose();
+    }
     mesh.material = Array.isArray(mesh.material) ? updated : updated[0];
   }
   activeRig.ambientMaterials = nextAmbientMats;
@@ -850,7 +1048,9 @@ function renderAmbientBar() {
 
 function renderPaintBar() {
   $('paintBar').classList.toggle('hidden', !state.paintOpen);
-  $('paintName').textContent = getActivePaintSpec().name;
+  const finishObj = PAINT_FINISHES.find((f) => f.id === state.paintFinish);
+  const suffix = state.paintFinish !== 'auto' && finishObj ? ` · ${finishObj.label}` : '';
+  $('paintName').textContent = `${getActivePaintSpec().name}${suffix}`;
   const wrap = $('paintSwatches');
   wrap.innerHTML = '';
   PAINT_COLORS.forEach((c) => {
@@ -866,6 +1066,20 @@ function renderPaintBar() {
       applyMaterials();
     });
     wrap.appendChild(sw);
+  });
+  const finWrap = $('paintFinishes');
+  finWrap.innerHTML = '';
+  PAINT_FINISHES.forEach((f) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = `paint-finish-btn${state.paintFinish === f.id ? ' active' : ''}`;
+    b.textContent = f.label;
+    b.addEventListener('click', () => {
+      state.paintFinish = f.id;
+      renderPaintBar();
+      applyMaterials();
+    });
+    finWrap.appendChild(b);
   });
   $('paintCustom').value = state.customPaintHex;
 }
@@ -1766,13 +1980,16 @@ window.__TESLA_APP__ = {
     $('explodeVal').textContent = `${Math.round(v * 100)}%`;
     syncTopRightTools();
   },
-  setPaint: (idOrHex) => {
-    if (idOrHex.startsWith('#')) {
-      state.paintId = 'custom';
-      state.customPaintHex = idOrHex;
-    } else {
-      state.paintId = idOrHex;
+  setPaint: (idOrHex, finish) => {
+    if (idOrHex) {
+      if (idOrHex.startsWith('#')) {
+        state.paintId = 'custom';
+        state.customPaintHex = idOrHex;
+      } else {
+        state.paintId = idOrHex;
+      }
     }
+    if (finish) state.paintFinish = finish;
     renderPaintBar();
     applyMaterials();
   },

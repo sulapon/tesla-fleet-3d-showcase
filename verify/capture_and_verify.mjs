@@ -140,7 +140,7 @@ await evalJs(`
   window.__TESLA_APP__.setLight('night', 1.0);
   window.__TESLA_APP__.onAction('doors');
   window.__TESLA_APP__.onAction('ambient');
-  window.__TESLA_APP__.setAmbient({ on: true, idx: 0, mode: 'solid', intensity: 2.6 });
+  window.__TESLA_APP__.setAmbient({ on: true, idx: 0, mode: 'static', intensity: 2.6 });
 `);
 await sleep(1100);
 const ambTest = await evalJs(`({
@@ -163,7 +163,7 @@ console.log('AMBIENT_MODES:', JSON.stringify({ breatheOk, rainbowOk, offOk }));
 
 // 4. Cybertruck X-ray + Explode screenshot
 await evalJs(`
-  window.__TESLA_APP__.setAmbient({ on: true, idx: 0, mode: 'solid', intensity: 1.6 });
+  window.__TESLA_APP__.setAmbient({ on: true, idx: 0, mode: 'static', intensity: 1.6 });
   window.__TESLA_APP__.onAction('ambient');
   window.__TESLA_APP__.setLight('soft', 1.2);
   window.__TESLA_APP__.onAction('doors');
@@ -178,10 +178,25 @@ await evalJs(`(async () => { await window.__TESLA_APP__.selectVehicle('modelx');
 await sleep(1400);
 await shot('04_modelx_falcon_doors.png');
 
-// 6. Model Y Juniper in Red with Paint bar
-await evalJs(`(async () => { await window.__TESLA_APP__.selectVehicle('modely'); window.__TESLA_APP__.setPaint('red'); window.__TESLA_APP__.onAction('paint'); })()`);
+// 6. Model Y Juniper in Red with Paint bar + Finish toggle verification
+await evalJs(`(async () => { await window.__TESLA_APP__.selectVehicle('modely'); window.__TESLA_APP__.setPaint('red', 'auto'); window.__TESLA_APP__.onAction('paint'); })()`);
 await sleep(1000);
+const paintCheck = await evalJs(`({
+  name: document.getElementById('paintName').textContent,
+  finishes: [...document.querySelectorAll('#paintFinishes button')].map(b => b.textContent),
+  barVisible: !document.getElementById('paintBar').classList.contains('hidden'),
+})`);
+console.log('PAINT:', JSON.stringify(paintCheck));
 await shot('05_modely_red_paint.png');
+
+await evalJs(`window.__TESLA_APP__.setPaint('blue', 'metallic')`);
+const paintMeta = await evalJs(`({ name: document.getElementById('paintName').textContent, finish: window.__TESLA_APP__.getState().paintFinish })`);
+await evalJs(`window.__TESLA_APP__.setPaint('green', 'satin')`);
+const paintSatin = await evalJs(`({ name: document.getElementById('paintName').textContent, finish: window.__TESLA_APP__.getState().paintFinish })`);
+await evalJs(`window.__TESLA_APP__.setPaint('black', 'matte')`);
+const paintMatte = await evalJs(`({ name: document.getElementById('paintName').textContent, finish: window.__TESLA_APP__.getState().paintFinish })`);
+await evalJs(`window.__TESLA_APP__.setPaint('stock', 'auto')`);
+console.log('PAINT_FINISHES:', JSON.stringify({ paintMeta, paintSatin, paintMatte }));
 
 // 7. Mobile viewport checks + screenshot
 const mobileChecks = [];

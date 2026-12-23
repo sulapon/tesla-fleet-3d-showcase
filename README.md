@@ -27,8 +27,8 @@
 ### 4. Model X Plaid 經典雙節鷹翼門開啟
 ![Model X 鷹翼門開啟](screenshots/04_modelx_falcon_doors.png)
 
-### 5. Model Y Juniper 車身換色（烈焰紅＋自訂色盤）
-![Model Y 烈焰紅換色](screenshots/05_modely_red_paint.png)
+### 5. Model Y Juniper 車身換色（烈焰寶石紅＋多層金屬清漆質感＋漆面選項）
+![Model Y 烈焰寶石紅換色](screenshots/05_modely_red_paint.png)
 
 ### 6. 手機直式響應式介面（390×844，無水平溢位）
 ![手機版 Cybertruck 展示](screenshots/06_mobile_cybertruck.png)
@@ -50,7 +50,7 @@
 ### 底部互動控制列
 - **車門 / 鷹翼門開關**：Cybertruck、Y、3 開啟四門；Model X 開啟經典雙節上掀式鷹翼門＋前門。
 - **前備箱 / 掀背尾門 / 行李廂 / 尾門捲簾**：依車型呈現專屬機構動作。
-- **車身顏色**：原廠原色＋8 種常用車色（珍珠白、純黑、深海藍、烈焰紅、隱形灰、液態銀、賽博金、霧面軍綠）＋自訂色盤。
+- **車身顏色（物理烤漆升級）**：全車系外漆改採 `MeshPhysicalMaterial` 雙層清漆物理材質（`clearcoat` / `clearcoatRoughness` / `iridescence` / `envMapIntensity`），含原廠原色＋8 種精調汽車色（**珍珠白多層漆、曜石黑、深海金屬藍、烈焰寶石紅、隱形鐵灰、快銀液態金屬、香檳賽博金、緞面軍綠**）＋自訂色盤，並提供 4 種漆面質感切換（**預設質感 / 亮面金屬烤漆 / 緞面消光 / 極霧改色膜**）。
 - **收折鏡 / 拆輪蓋 / 轉向示範**：後視鏡收折、卸除氣動輪蓋、前輪 ±24° 轉向（Cybertruck 同步後輪 ±10° 反向轉向）。
 - **加強版座艙氛圍燈**：
   - **真 3D 座艙點光源**：每台車在儀表台前緣與左右門側內建 **3 顆 `THREE.PointLight`**（掛載於 `sprungGroup`，會隨氣壓懸吊升降），將光暈真正打在內裝上。
