@@ -1,0 +1,722 @@
+{
+  "front_fender_l": {
+    "zh": "左前葉子板",
+    "en": "Front Fender L",
+    "cat": "body",
+    "src": "official",
+    "desc": "Sculpted 曲面多截面放樣前葉子板，定義官方車寬 1,920 mm（±960 mm），內切圓弧輪拱。",
+    "mat": "沖壓鋁合金烤漆"
+  },
+  "front_fender_r": {
+    "zh": "右前葉子板",
+    "en": "Front Fender R",
+    "cat": "body",
+    "src": "official",
+    "desc": "與左側對稱之 sculpted 前葉子板，精確對齊官方車寬 1,920 mm。",
+    "mat": "沖壓鋁合金烤漆"
+  },
+  "rear_quarter_l": {
+    "zh": "左後葉子板與側圍",
+    "en": "Rear Quarter L",
+    "cat": "body",
+    "src": "official",
+    "desc": "一體延伸至掀背尾燈的流線後輪拱側圍，銜接 Juniper 寬體肩線。",
+    "mat": "高張力鋼板烤漆"
+  },
+  "rear_quarter_r": {
+    "zh": "右後葉子板與側圍",
+    "en": "Rear Quarter R",
+    "cat": "body",
+    "src": "official",
+    "desc": "右側流線後輪拱側圍，定義官方車寬 1,920 mm 與緊緻車尾腰線。",
+    "mat": "高張力鋼板烤漆"
+  },
+  "door_fl": {
+    "zh": "左前無框車門",
+    "en": "Front Door L",
+    "cat": "body",
+    "src": "official",
+    "desc": "流線放樣車門外皮＋齊平黑色門把＋雙色內飾板與扶手；支援動態開啟 62°（含無框車窗與後視鏡）。",
+    "mat": "鋁合金外板＋環保素皮內飾"
+  },
+  "door_fr": {
+    "zh": "右前無框車門",
+    "en": "Front Door R",
+    "cat": "body",
+    "src": "official",
+    "desc": "右前無框車門總成，與右前車窗與後視鏡共用鉸鏈樞紐。",
+    "mat": "鋁合金外板＋環保素皮內飾"
+  },
+  "door_rl": {
+    "zh": "左後無框車門",
+    "en": "Rear Door L",
+    "cat": "body",
+    "src": "official",
+    "desc": "寬口徑後無框車門，搭配 Juniper 雙色飾板與齊平門把，隨動態指令一鍵開啟。",
+    "mat": "鋁合金外板＋環保素皮內飾"
+  },
+  "door_rr": {
+    "zh": "右後無框車門",
+    "en": "Rear Door R",
+    "cat": "body",
+    "src": "official",
+    "desc": "右後無框車門總成，提供寬敞二排進出空間與側撞防護。",
+    "mat": "鋁合金外板＋環保素皮內飾"
+  },
+  "frunk_hood": {
+    "zh": "蛤殼式前備箱蓋",
+    "en": "Front Frunk Hood",
+    "cat": "body",
+    "src": "official",
+    "desc": "Juniper 改款下削流線前蓋，無接縫包覆雙前葉子板，開啟可露 117 L 前備箱（動態上掀 54°）。",
+    "mat": "鋁合金烤漆"
+  },
+  "liftgate": {
+    "zh": "電動掀背尾門",
+    "en": "Power Liftgate",
+    "cat": "body",
+    "src": "official",
+    "desc": "一體式快背電動掀背尾門含鴨尾擾流緣，與後擋玻璃及貫穿尾燈條連動上掀 68°（官方總長尾端 -2,398.5 mm）。",
+    "mat": "複合鋁鋼烤漆"
+  },
+  "front_bumper": {
+    "zh": "Juniper 前保險桿",
+    "en": "Front Bumper",
+    "cat": "body",
+    "src": "official",
+    "desc": "2025 Juniper 簡約空力前保桿，前緣精確落在 +2,398.5 mm，整合主動進氣格柵與前下擾流唇。",
+    "mat": "聚丙烯烤漆＋消光格柵"
+  },
+  "rear_bumper": {
+    "zh": "後保險桿與擴散器",
+    "en": "Rear Bumper & Diffuser",
+    "cat": "body",
+    "src": "official",
+    "desc": "後緣精確落在 -2,398.5 mm，整合大面積消光黑後擴散器與 5 道導流鰭片，優化高速風阻至 Cd 0.22。",
+    "mat": "聚丙烯烤漆＋消光擴散器"
+  },
+  "fender_flare_fl": {
+    "zh": "左前輪拱防刮護板",
+    "en": "Wheel Arch Trim FL",
+    "cat": "body",
+    "src": "est",
+    "desc": "SUV 專屬消光黑輪拱飾條，包覆車輪上緣並銜接側裙護板。",
+    "mat": "消光防刮聚合物"
+  },
+  "fender_flare_fr": {
+    "zh": "右前輪拱防刮護板",
+    "en": "Wheel Arch Trim FR",
+    "cat": "body",
+    "src": "est",
+    "desc": "SUV 專屬消光黑輪拱飾條，包覆車輪上緣並銜接側裙護板。",
+    "mat": "消光防刮聚合物"
+  },
+  "fender_flare_rl": {
+    "zh": "左後輪拱防刮護板",
+    "en": "Wheel Arch Trim RL",
+    "cat": "body",
+    "src": "est",
+    "desc": "SUV 專屬消光黑輪拱飾條，包覆車輪上緣並銜接側裙護板。",
+    "mat": "消光防刮聚合物"
+  },
+  "fender_flare_rr": {
+    "zh": "右後輪拱防刮護板",
+    "en": "Wheel Arch Trim RR",
+    "cat": "body",
+    "src": "est",
+    "desc": "SUV 專屬消光黑輪拱飾條，包覆車輪上緣並銜接側裙護板。",
+    "mat": "消光防刮聚合物"
+  },
+  "rocker_panels": {
+    "zh": "雙側裙防刮護板",
+    "en": "Side Rocker Panels",
+    "cat": "body",
+    "src": "est",
+    "desc": "貫穿前後輪拱之間的消光側裙飾板，底面齊平電池包側防護區。",
+    "mat": "消光防刮聚合物"
+  },
+  "aero_underbody": {
+    "zh": "底部平整空力護板",
+    "en": "Aero Underbody Panels",
+    "cat": "body",
+    "src": "est",
+    "desc": "底盤全平擾流護板，有效提升高速行駛穩定性與 WLTP 續航表現。",
+    "mat": "玻璃纖維增強護板"
+  },
+  "pillars_frame": {
+    "zh": "A/B/C/D 柱與車頂縱樑",
+    "en": "Pillars & Roof Frame",
+    "cat": "body",
+    "src": "est",
+    "desc": "包覆全景玻璃頂的高強度硼鋼 A/B/C/D 柱骨架與拱形車頂縱樑。",
+    "mat": "高強度硼鋼＋亮黑飾條"
+  },
+  "mirror_l": {
+    "zh": "左側後視鏡",
+    "en": "Side Mirror L",
+    "cat": "body",
+    "src": "official",
+    "desc": "展開外緣精確為 +1,064.5 mm（全車含鏡總寬 2,129 mm），動態支援收折對應折鏡寬 1,982 mm。",
+    "mat": "烤漆殼＋防眩光鏡片"
+  },
+  "mirror_r": {
+    "zh": "右側後視鏡",
+    "en": "Side Mirror R",
+    "cat": "body",
+    "src": "official",
+    "desc": "展開外緣精確為 -1,064.5 mm，隨右前無框車門連動與電動收折。",
+    "mat": "烤漆殼＋防眩光鏡片"
+  },
+  "hw4_cameras": {
+    "zh": "HW4 自動輔助駕駛鏡頭組",
+    "en": "HW4 Autopilot Cameras",
+    "cat": "body",
+    "src": "est",
+    "desc": "Juniper 升級含前保桿攝影機、前擋三目視覺模組、雙葉子板側鏡、B 柱鏡頭與尾門倒車鏡。",
+    "mat": "亮黑光學鏡頭模組"
+  },
+  "wipers": {
+    "zh": "雙臂隱藏式前雨刷",
+    "en": "Front Windshield Wipers",
+    "cat": "body",
+    "src": "est",
+    "desc": "藏於前蓋後緣氣流槽內的 26 吋／20 吋雙雨刷，降低風噪。",
+    "mat": "合金臂＋氟橡膠條"
+  },
+  "charge_port": {
+    "zh": "左後充電孔蓋",
+    "en": "Charge Port Door",
+    "cat": "body",
+    "src": "est",
+    "desc": "整合於左後尾燈側翼內的電動充電孔，支援 250 kW V3/V4 超級充電。",
+    "mat": "亮黑飾蓋＋狀態 LED"
+  },
+  "tesla_badges": {
+    "zh": "TESLA 徽章與尾標字體",
+    "en": "Tesla Badges & Wordmark",
+    "cat": "body",
+    "src": "est",
+    "desc": "車頭 T 字徽標與 Juniper 尾門橫列 TESLA 金屬字標。",
+    "mat": "鍍鉻金屬徽飾"
+  },
+  "windshield": {
+    "zh": "前擋風聲學玻璃",
+    "en": "Acoustic Windshield",
+    "cat": "glass",
+    "src": "official",
+    "desc": "Juniper 全面升級雙層隔音夾層玻璃，顯著降低高速風切聲。",
+    "mat": "雙層聲學夾層玻璃"
+  },
+  "glass_roof": {
+    "zh": "全景隔熱玻璃車頂",
+    "en": "Panoramic Glass Roof",
+    "cat": "glass",
+    "src": "official",
+    "desc": "一體成型鍍銀隔熱天幕玻璃，頂點精確鎖定官方未載重總高 1,624.0 mm。",
+    "mat": "UV/IR 鍍銀隔熱玻璃"
+  },
+  "rear_glass": {
+    "zh": "後擋快背玻璃",
+    "en": "Rear Liftgate Glass",
+    "cat": "glass",
+    "src": "est",
+    "desc": "整合於電動掀背尾門上的傾斜大面積後窗，隨尾門連動上掀。",
+    "mat": "強化隔熱玻璃"
+  },
+  "win_fl": {
+    "zh": "左前無框聲學車窗",
+    "en": "Door Glass FL",
+    "cat": "glass",
+    "src": "official",
+    "desc": "雙層隔音無框車窗，隨左前門連動旋開。",
+    "mat": "雙層聲學玻璃"
+  },
+  "win_fr": {
+    "zh": "右前無框聲學車窗",
+    "en": "Door Glass FR",
+    "cat": "glass",
+    "src": "official",
+    "desc": "右前雙層隔音無框車窗，隨右前門連動旋開。",
+    "mat": "雙層聲學玻璃"
+  },
+  "win_rl": {
+    "zh": "左後無框聲學車窗",
+    "en": "Door Glass RL",
+    "cat": "glass",
+    "src": "official",
+    "desc": "Juniper 升級後排雙層隔音玻璃，隨左後門開啟。",
+    "mat": "雙層聲學玻璃"
+  },
+  "win_rr": {
+    "zh": "右後無框聲學車窗",
+    "en": "Door Glass RR",
+    "cat": "glass",
+    "src": "official",
+    "desc": "右後雙層隔音無框玻璃，隨右後門連動開啟。",
+    "mat": "雙層聲學玻璃"
+  },
+  "front_drl_bar": {
+    "zh": "Juniper 貫穿式前日行燈條",
+    "en": "Full-Width Front DRL Bar",
+    "cat": "light",
+    "src": "official",
+    "desc": "2025 Model Y Juniper 最大辨識特徵：三段無縫貫穿前臉的超纖細 LED 日行燈光刀！",
+    "mat": "高亮度白光 LED 導光條"
+  },
+  "headlights": {
+    "zh": "下嵌矩陣式 LED 主頭燈",
+    "en": "Matrix LED Headlights",
+    "cat": "light",
+    "src": "official",
+    "desc": "移至前保桿兩側導流口內嵌的分離式自適應遠光矩陣燈組。",
+    "mat": "自適應矩陣 LED"
+  },
+  "rear_lightbar": {
+    "zh": "Juniper 漫反射貫穿尾燈條",
+    "en": "Indirect Rear Lightbar",
+    "cat": "light",
+    "src": "official",
+    "desc": "全球首創大面積間接漫反射尾燈光幕，橫貫電動掀背尾門並隨尾門同步上掀！",
+    "mat": "間接漫反射紅光 LED"
+  },
+  "high_mount_stop": {
+    "zh": "高位第三煞車燈",
+    "en": "Center High-Mount Stop",
+    "cat": "light",
+    "src": "est",
+    "desc": "隱藏於掀背尾門鴨尾玻璃上緣的高亮度 LED 煞車燈條。",
+    "mat": "紅光 LED 陣列"
+  },
+  "frunk_light": {
+    "zh": "前備箱 LED 照明條",
+    "en": "Frunk LED Light",
+    "cat": "light",
+    "src": "est",
+    "desc": "開蓋自動點亮 117 L 前備箱內部空間。",
+    "mat": "冷白 LED"
+  },
+  "frunk_tub": {
+    "zh": "前備箱儲物槽 (117 L)",
+    "en": "Frunk Tub (117 L)",
+    "cat": "cargo",
+    "src": "official",
+    "desc": "Juniper 新增底部排水孔之 117 L 前置物槽，方便露營或冰敷收納後直接沖洗。",
+    "mat": "耐衝擊複合塑槽"
+  },
+  "trunk_bay": {
+    "zh": "後行李廂空間 (822–854 L)",
+    "en": "Rear Trunk Well",
+    "cat": "cargo",
+    "src": "official",
+    "desc": "五座標準容積約 822–854 L，後座電動傾倒後最大可達 2,138 L。",
+    "mat": "植絨耐磨複合內襯"
+  },
+  "sub_trunk": {
+    "zh": "後廂地板下隱藏深井",
+    "en": "Rear Sub-Trunk",
+    "cat": "cargo",
+    "src": "est",
+    "desc": "掀背尾廂地板下方的超深隱蔽儲物格，可垂直放置隨車旅行包或充電槍。",
+    "mat": "防水複合塑槽"
+  },
+  "parcel_shelf": {
+    "zh": "可折疊後廂障板",
+    "en": "Folding Parcel Shelf",
+    "cat": "cargo",
+    "src": "est",
+    "desc": "隔絕後廂視線與行駛噪音的磁吸式折疊行李廂隔板。",
+    "mat": "織布包覆蜂巢板"
+  },
+  "frunk_struts": {
+    "zh": "前蓋雙氣壓撐桿",
+    "en": "Frunk Gas Struts",
+    "cat": "cargo",
+    "src": "est",
+    "desc": "支撐蛤殼式鋁合金前蓋平順開啟與緩衝閉合。",
+    "mat": "陽極處理氮氣撐桿"
+  },
+  "cabin_floor": {
+    "zh": "平坦座艙地板與踏板",
+    "en": "Flat Floor & Pedals",
+    "cat": "cabin",
+    "src": "est",
+    "desc": "無中央通道隆起的平整純電底盤地坪與金屬電門／煞車踏板。",
+    "mat": "聲學地毯＋拉絲鋁"
+  },
+  "dashboard": {
+    "zh": "極簡環抱式儀表台",
+    "en": "Minimalist Dashboard",
+    "cat": "cabin",
+    "src": "est",
+    "desc": "Juniper 改款取消傳統撥桿並導入織布／白色橫貫飾條與隱藏式出風縫。",
+    "mat": "軟質聚合物＋織布飾板"
+  },
+  "cabin_ambient": {
+    "zh": "環艙 RGB 氛圍燈條",
+    "en": "Wrap-Around Ambient LED",
+    "cat": "cabin",
+    "src": "official",
+    "desc": "Juniper 標配貫穿儀表台並延伸至四門門板的細長 RGB 氛圍燈；可於「動態」切換 6 色！",
+    "mat": "RGB 光纖導光條"
+  },
+  "screen_front": {
+    "zh": "15.4 吋前排中控螢幕",
+    "en": "15.4\" Center Touchscreen",
+    "cat": "cabin",
+    "src": "official",
+    "desc": "官方規格 15.4 吋窄邊框觸控螢幕（約 341×192 mm），整合 P/R/N/D 滑動換檔與全車控制。",
+    "mat": "防眩光鋼化觸控面板"
+  },
+  "screen_rear": {
+    "zh": "8.0 吋後排乘客螢幕",
+    "en": "8.0\" Rear Touchscreen",
+    "cat": "cabin",
+    "src": "official",
+    "desc": "Juniper 全新導入 8.0 吋後排螢幕（約 177×100 mm），控制後座空調、座椅加熱與串流影音。",
+    "mat": "鋼化觸控螢幕"
+  },
+  "steering_wheel": {
+    "zh": "多功能方向盤 (含轉向燈撥桿)",
+    "en": "Steering Wheel",
+    "cat": "cabin",
+    "src": "official",
+    "desc": "Juniper 改款保留細緻金屬滾輪與方向燈控制撥桿，提升日常轉向直覺度。",
+    "mat": "素皮包覆＋金屬滾輪"
+  },
+  "center_console": {
+    "zh": "中央扶手箱與無線充電",
+    "en": "Center Console",
+    "cat": "cabin",
+    "src": "est",
+    "desc": "雙手機絨面無線充電座、滑蓋置杯架與深層扶手置物空間。",
+    "mat": "軟質包覆＋絨面墊"
+  },
+  "seats_front_l": {
+    "zh": "左前通風加熱駕駛座",
+    "en": "Front Seat L",
+    "cat": "cabin",
+    "src": "official",
+    "desc": "官方第一排頭部 1,041 mm、腿部 1,063 mm、肩寬 1,433 mm；Juniper 新增打孔通風座椅。",
+    "mat": "透氣素皮＋電動骨架"
+  },
+  "seats_front_r": {
+    "zh": "右前通風加熱副駕座",
+    "en": "Front Seat R",
+    "cat": "cabin",
+    "src": "official",
+    "desc": "與駕駛座對稱的電動通風加熱座椅。",
+    "mat": "透氣素皮＋電動骨架"
+  },
+  "seats_rear": {
+    "zh": "後排三人電動傾倒長椅",
+    "en": "Rear 60/40 Bench",
+    "cat": "cabin",
+    "src": "official",
+    "desc": "官方第二排頭部 1,001 mm、腿部 1,029 mm、肩寬 1,351 mm；Juniper 升級後廂一鍵電動傾倒與椅背加長。",
+    "mat": "透氣素皮＋電動摺疊"
+  },
+  "rearview_mirror": {
+    "zh": "自動防眩車內後視鏡",
+    "en": "Rearview Mirror",
+    "cat": "cabin",
+    "src": "est",
+    "desc": "無邊框防眩光後視鏡與頂燈控制台。",
+    "mat": "光學鏡＋複合殼"
+  },
+  "audio_speakers": {
+    "zh": "15 揚聲器＋重低音音響",
+    "en": "15-Speaker Audio",
+    "cat": "cabin",
+    "src": "official",
+    "desc": "Long Range AWD 標配 15 揚聲器與後置低音砲環繞音響。",
+    "mat": "複合振膜單體"
+  },
+  "battery_pack": {
+    "zh": "79 kWh 2170 電池包外殼",
+    "en": "79 kWh Battery Pack",
+    "cat": "powertrain",
+    "src": "teardown",
+    "desc": "底面緊貼未載重離地高 167 mm；內分 4 組縱向模組配置，採用高效液冷板與鋁合金防護外殼。",
+    "mat": "高強鋁鋼複合箱體"
+  },
+  "cells_2170": {
+    "zh": "2170 圓柱電芯陣列 (×176)",
+    "en": "2170 Cell Matrix (x176)",
+    "cat": "powertrain",
+    "src": "teardown",
+    "desc": "真實 Ø21×70 mm 圓柱電芯（實車約 4,416 顆分 4 模組；此處以 InstancedMesh 繪製 176 顆 1:1 比例代表陣列）。",
+    "mat": "鍍鎳鋼殼圓柱電芯"
+  },
+  "hv_controller": {
+    "zh": "高壓 Penthouse 與橘色線束",
+    "en": "HV Penthouse & Cables",
+    "cat": "powertrain",
+    "src": "teardown",
+    "desc": "400V 高壓配電匯流箱、BMS 控制器與前後馬達高壓動力纜線。",
+    "mat": "絕緣橘色高壓線束"
+  },
+  "motor_front": {
+    "zh": "前感應異步驅動單元",
+    "en": "Front Induction Motor",
+    "cat": "powertrain",
+    "src": "teardown",
+    "desc": "Long Range AWD 前軸輔助感應馬達＋減速箱，巡航時可完全斷電零拖曳。",
+    "mat": "壓鑄鋁外殼＋銅線定子"
+  },
+  "motor_rear": {
+    "zh": "後永磁同步主驅動單元",
+    "en": "Rear PM Motor & Inverter",
+    "cat": "powertrain",
+    "src": "teardown",
+    "desc": "後軸主力永磁同步馬達與 SiC 碳化矽逆變器（全車 AWD 輸出約 384–514 hp，視市場軟體版本而定）。",
+    "mat": "壓鑄鋁殼＋SiC 逆變器"
+  },
+  "heat_pump_radiator": {
+    "zh": "熱泵 Octovalve 與散熱排",
+    "en": "Heat Pump & Radiator",
+    "cat": "powertrain",
+    "src": "teardown",
+    "desc": "Tesla 經典八通閥熱泵模組與前斜置雙風扇散熱排，兼顧冬季低溫續航與超充預熱。",
+    "mat": "釺焊鋁散熱排＋閥體"
+  },
+  "cooling_lines": {
+    "zh": "電池雙迴路冷卻鋁管",
+    "en": "Coolant Manifolds",
+    "cat": "powertrain",
+    "src": "est",
+    "desc": "串聯 Octovalve、電池包與雙馬達逆變器之液冷管路。",
+    "mat": "陽極鋁製冷卻管"
+  },
+  "gigacasting_front": {
+    "zh": "前鋁合金一體壓鑄車體",
+    "en": "Front Gigacasting",
+    "cat": "chassis",
+    "src": "teardown",
+    "desc": "由大型壓鑄機一體成型的鋁合金前車體，整合避震塔與前防撞樑結構。",
+    "mat": "免熱處理壓鑄鋁"
+  },
+  "gigacasting_rear": {
+    "zh": "後鋁合金一體壓鑄車體",
+    "en": "Rear Gigacasting",
+    "cat": "chassis",
+    "src": "teardown",
+    "desc": "6,000 噸級 Giga Press 一體壓鑄後車體，取代 70 多件沖壓焊接件。",
+    "mat": "免熱處理壓鑄鋁"
+  },
+  "steering_rack": {
+    "zh": "電動輔助轉向機 (EPS)",
+    "en": "EPS Steering Rack",
+    "cat": "chassis",
+    "src": "est",
+    "desc": "雙小齒輪電動轉向機，動態示範前輪 ±26° 同步偏轉。",
+    "mat": "合金鋼殼＋無刷馬達"
+  },
+  "tie_rods_f": {
+    "zh": "前轉向拉桿",
+    "en": "Front Tie Rods",
+    "cat": "chassis",
+    "src": "est",
+    "desc": "連接轉向機與左右前輪轉向節羊角。",
+    "mat": "鍛造合金鋼"
+  },
+  "strut_fl": {
+    "zh": "左前減震支柱與螺旋彈簧",
+    "en": "Suspension Strut FL",
+    "cat": "chassis",
+    "src": "official",
+    "desc": "Juniper 全面調校頻率感應減震阻尼器（FSD），大幅改善碎震過濾與行路質感。",
+    "mat": "高強鋼筒＋頻率感應閥"
+  },
+  "strut_fr": {
+    "zh": "右前減震支柱與螺旋彈簧",
+    "en": "Suspension Strut FR",
+    "cat": "chassis",
+    "src": "official",
+    "desc": "Juniper 全面調校頻率感應減震阻尼器（FSD），大幅改善碎震過濾與行路質感。",
+    "mat": "高強鋼筒＋頻率感應閥"
+  },
+  "strut_rl": {
+    "zh": "左後減震支柱與螺旋彈簧",
+    "en": "Suspension Strut RL",
+    "cat": "chassis",
+    "src": "official",
+    "desc": "Juniper 全面調校頻率感應減震阻尼器（FSD），大幅改善碎震過濾與行路質感。",
+    "mat": "高強鋼筒＋頻率感應閥"
+  },
+  "strut_rr": {
+    "zh": "右後減震支柱與螺旋彈簧",
+    "en": "Suspension Strut RR",
+    "cat": "chassis",
+    "src": "official",
+    "desc": "Juniper 全面調校頻率感應減震阻尼器（FSD），大幅改善碎震過濾與行路質感。",
+    "mat": "高強鋼筒＋頻率感應閥"
+  },
+  "control_arms_f": {
+    "zh": "前鍛造鋁雙 A 臂懸吊",
+    "en": "Front Double Wishbone",
+    "cat": "chassis",
+    "src": "est",
+    "desc": "高剛性上下雙叉臂前懸吊幾何。",
+    "mat": "鍛造鋁合金"
+  },
+  "control_arms_r": {
+    "zh": "後五連桿獨立懸吊",
+    "en": "Rear Multi-Link Arms",
+    "cat": "chassis",
+    "src": "est",
+    "desc": "兼顧舒適抑震與彎道循跡性的多連桿後懸吊。",
+    "mat": "鍛造鋁合金"
+  },
+  "half_shafts_f": {
+    "zh": "前等速傳動半軸",
+    "en": "Front Half Shafts",
+    "cat": "chassis",
+    "src": "est",
+    "desc": "將前感應馬達扭力傳遞至前輪。",
+    "mat": "高強合金鋼"
+  },
+  "half_shafts_r": {
+    "zh": "後等速傳動半軸",
+    "en": "Rear Half Shafts",
+    "cat": "chassis",
+    "src": "est",
+    "desc": "將後永磁馬達扭力傳遞至後輪。",
+    "mat": "高強合金鋼"
+  },
+  "sway_bars": {
+    "zh": "前後防傾穩定桿",
+    "en": "Anti-Roll Sway Bars",
+    "cat": "chassis",
+    "src": "est",
+    "desc": "降低高重心 SUV 過彎側傾。",
+    "mat": "彈簧鋼"
+  },
+  "wheel_fl": {
+    "zh": "左前 19 吋輪胎與輪圈",
+    "en": "Wheel FL (255/45R19)",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "官方 255/45R19（計算外徑 712.1 mm，底面精確貼地 Y=0），19×9.5J ET45，5×114.3 mm 鎖附扭力 175 Nm。",
+    "mat": "全季胎＋19 吋合金圈"
+  },
+  "wheel_fr": {
+    "zh": "右前 19 吋輪胎與輪圈",
+    "en": "Wheel FR (255/45R19)",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "官方前輪距 1,636 mm（輪心 ±818 mm），軸距 2,890 mm。",
+    "mat": "全季胎＋19 吋合金圈"
+  },
+  "wheel_rl": {
+    "zh": "左後 19 吋輪胎與輪圈",
+    "en": "Wheel RL (255/45R19)",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "拆下 Crossflow 氣動輪蓋後可見 10 輻合金圈與 5×114.3 螺帽。",
+    "mat": "全季胎＋19 吋合金圈"
+  },
+  "wheel_rr": {
+    "zh": "右後 19 吋輪胎與輪圈",
+    "en": "Wheel RR (255/45R19)",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "官方後輪距 1,636 mm，外徑 712.1 mm 貼齊地面基準。",
+    "mat": "全季胎＋19 吋合金圈"
+  },
+  "aero_cover_fl": {
+    "zh": "左前 Crossflow 氣動輪蓋",
+    "en": "Crossflow Cover FL",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "Juniper 專屬低風阻氣動輪圈蓋，可於「動態」一鍵拆卸檢視 10 輻合金裸圈。",
+    "mat": "ABS 消光空力護蓋"
+  },
+  "aero_cover_fr": {
+    "zh": "右前 Crossflow 氣動輪蓋",
+    "en": "Crossflow Cover FR",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "Juniper 專屬低風阻氣動輪圈蓋，可於「動態」一鍵拆卸檢視 10 輻合金裸圈。",
+    "mat": "ABS 消光空力護蓋"
+  },
+  "aero_cover_rl": {
+    "zh": "左後 Crossflow 氣動輪蓋",
+    "en": "Crossflow Cover RL",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "Juniper 專屬低風阻氣動輪圈蓋，可於「動態」一鍵拆卸檢視 10 輻合金裸圈。",
+    "mat": "ABS 消光空力護蓋"
+  },
+  "aero_cover_rr": {
+    "zh": "右後 Crossflow 氣動輪蓋",
+    "en": "Crossflow Cover RR",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "Juniper 專屬低風阻氣動輪圈蓋，可於「動態」一鍵拆卸檢視 10 輻合金裸圈。",
+    "mat": "ABS 消光空力護蓋"
+  },
+  "brake_fl": {
+    "zh": "左前通風煞車碟與卡鉗",
+    "en": "Brake Assembly FL",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "官方通風煞車碟 Ø355×25 mm，配固定式多活塞卡鉗。",
+    "mat": "通風鑄鐵碟＋鋁製卡鉗"
+  },
+  "hub_knuckle_fl": {
+    "zh": "左前轉向節羊角",
+    "en": "Hub Knuckle FL",
+    "cat": "wheel",
+    "src": "est",
+    "desc": "鋁合金轉向節與輪軸軸承座。",
+    "mat": "鍛造鋁合金"
+  },
+  "brake_fr": {
+    "zh": "右前通風煞車碟與卡鉗",
+    "en": "Brake Assembly FR",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "官方通風煞車碟 Ø355×25 mm，配固定式多活塞卡鉗。",
+    "mat": "通風鑄鐵碟＋鋁製卡鉗"
+  },
+  "hub_knuckle_fr": {
+    "zh": "右前轉向節羊角",
+    "en": "Hub Knuckle FR",
+    "cat": "wheel",
+    "src": "est",
+    "desc": "鋁合金轉向節與輪軸軸承座。",
+    "mat": "鍛造鋁合金"
+  },
+  "brake_rl": {
+    "zh": "左後通風煞車碟與卡鉗",
+    "en": "Brake Assembly RL",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "官方通風煞車碟 Ø335×20 mm，配整合 EPB 單活塞浮動卡鉗。",
+    "mat": "通風鑄鐵碟＋鋁製卡鉗"
+  },
+  "hub_knuckle_rl": {
+    "zh": "左後轉向節羊角",
+    "en": "Hub Knuckle RL",
+    "cat": "wheel",
+    "src": "est",
+    "desc": "鋁合金轉向節與輪軸軸承座。",
+    "mat": "鍛造鋁合金"
+  },
+  "brake_rr": {
+    "zh": "右後通風煞車碟與卡鉗",
+    "en": "Brake Assembly RR",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "官方通風煞車碟 Ø335×20 mm，配整合 EPB 單活塞浮動卡鉗。",
+    "mat": "通風鑄鐵碟＋鋁製卡鉗"
+  },
+  "hub_knuckle_rr": {
+    "zh": "右後轉向節羊角",
+    "en": "Hub Knuckle RR",
+    "cat": "wheel",
+    "src": "est",
+    "desc": "鋁合金轉向節與輪軸軸承座。",
+    "mat": "鍛造鋁合金"
+  }
+}

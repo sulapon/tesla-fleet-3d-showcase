@@ -1,0 +1,13 @@
+{
+  "raw_bytes": 726392,
+  "length_mm": 4760.8,
+  "width_mm": 2081.0,
+  "height_mm": 1462.0,
+  "ymin_mm": -0.0,
+  "part_count": 83,
+  "cell_count": 144,
+  "extra_in_glb": [
+    "battery_cells",
+    "powertrain"
+  ]
+}

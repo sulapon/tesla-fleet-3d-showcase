@@ -1,0 +1,754 @@
+{
+  "front_fender_l": {
+    "zh": "左前寬體葉子板",
+    "en": "Front Fender L",
+    "cat": "body",
+    "src": "official",
+    "desc": "旗艦 SUV 寬體外廓，定義官方不含鏡總寬 1,999 mm（±999.5 mm）。",
+    "mat": "珍珠白多層烤漆"
+  },
+  "front_fender_r": {
+    "zh": "右前寬體葉子板",
+    "en": "Front Fender R",
+    "cat": "body",
+    "src": "official",
+    "desc": "右側寬體前葉子板，精確對齊官方車寬 1,999 mm。",
+    "mat": "珍珠白多層烤漆"
+  },
+  "rear_quarter_l": {
+    "zh": "左後寬體側圍",
+    "en": "Rear Quarter L",
+    "cat": "body",
+    "src": "official",
+    "desc": "後輪拱寬體外張銜接 275/45R20 寬胎，支撐第三排座艙與電動尾門。",
+    "mat": "珍珠白多層烤漆"
+  },
+  "rear_quarter_r": {
+    "zh": "右後寬體側圍",
+    "en": "Rear Quarter R",
+    "cat": "body",
+    "src": "official",
+    "desc": "右側寬體後輪拱側圍，對齊官方車寬 1,999 mm。",
+    "mat": "珍珠白多層烤漆"
+  },
+  "door_fl": {
+    "zh": "左前自動感應電動門",
+    "en": "Auto-Present Front Door L",
+    "cat": "body",
+    "src": "official",
+    "desc": "Model X 招牌自動感應迎賓前門（靠近自動開啟，踩煞車自動關門）；動態面板可開啟 62°。",
+    "mat": "鋁合金外板＋電動驅動機構"
+  },
+  "door_fr": {
+    "zh": "右前自動感應電動門",
+    "en": "Auto-Present Front Door R",
+    "cat": "body",
+    "src": "official",
+    "desc": "右前電動迎賓車門，含無框車窗與右後視鏡連動開啟。",
+    "mat": "鋁合金外板＋電動驅動機構"
+  },
+  "falcon_upper_l": {
+    "zh": "左鷹翼門上臂頂板",
+    "en": "Falcon Wing Upper L",
+    "cat": "body",
+    "src": "official",
+    "desc": "雙節式鷹翼門（Falcon Wing Door）上段鋁合金頂板＋超音波防撞感測器！點擊「鷹翼門」體驗真實雙鉸鏈上掀展開！",
+    "mat": "鋁合金骨架＋超音波感測器"
+  },
+  "falcon_upper_r": {
+    "zh": "右鷹翼門上臂頂板",
+    "en": "Falcon Wing Upper R",
+    "cat": "body",
+    "src": "official",
+    "desc": "右後雙節式鷹翼門上段頂板，與左門共用車頂中央高剛性鋼骨縱樑。",
+    "mat": "鋁合金骨架＋超音波感測器"
+  },
+  "falcon_lower_l": {
+    "zh": "左鷹翼門下段門體",
+    "en": "Falcon Wing Lower L",
+    "cat": "body",
+    "src": "official",
+    "desc": "透過肘部雙鉸鏈連桿於開啟時自動垂直內摺，狹窄車位僅需約 30 cm 側邊空間即可進出二/三排！",
+    "mat": "鋁合金外板＋防夾膠條"
+  },
+  "falcon_lower_r": {
+    "zh": "右鷹翼門下段門體",
+    "en": "Falcon Wing Lower R",
+    "cat": "body",
+    "src": "official",
+    "desc": "右後雙節式鷹翼門下段門體，開啟時隨上臂同步雙關節展開。",
+    "mat": "鋁合金外板＋防夾膠條"
+  },
+  "frunk_hood": {
+    "zh": "前備箱蓋 (183 L)",
+    "en": "Front Hood",
+    "cat": "body",
+    "src": "official",
+    "desc": "寬闊鋁合金前蓋，掀開露出官方 183 L 前備箱空間。",
+    "mat": "沖壓鋁合金烤漆"
+  },
+  "liftgate": {
+    "zh": "電動掀背尾門與主動尾翼",
+    "en": "Power Liftgate & Wing",
+    "cat": "body",
+    "src": "official",
+    "desc": "高開啟高度電動掀背尾門（官方全開最高約 2.5 m），附 Plaid 專屬車速感應式雙柱尾翼。",
+    "mat": "鋁鋼複合＋碳黑尾翼"
+  },
+  "plaid_badge": {
+    "zh": "Plaid 格紋立體徽章",
+    "en": "Plaid Rear Badge",
+    "cat": "body",
+    "src": "official",
+    "desc": "1,020 hp 三馬達旗艦專屬紅黑格紋金屬徽章，隨尾門連動開啟。",
+    "mat": "陽極金屬浮雕"
+  },
+  "front_bumper": {
+    "zh": "Plaid 運動化前保險桿",
+    "en": "Front Bumper (Plaid)",
+    "cat": "body",
+    "src": "official",
+    "desc": "前緣精確落在 +2,532.5 mm，加大前下進氣口供應 1,020 hp 三馬達與 100 kWh 散熱需求。",
+    "mat": "烤漆保桿＋主動格柵"
+  },
+  "rear_bumper": {
+    "zh": "後保險桿與導流擴散器",
+    "en": "Rear Bumper & Diffuser",
+    "cat": "body",
+    "src": "official",
+    "desc": "後緣精確落在 -2,532.5 mm，整合五鰭式導流擴散器與隱藏拖車鉤蓋（最大拖曳 2,268 kg）。",
+    "mat": "烤漆保桿＋消光擴散器"
+  },
+  "fender_flare_fl": {
+    "zh": "左前輪拱飾條",
+    "en": "Wheel Arch Trim FL",
+    "cat": "body",
+    "src": "est",
+    "desc": "包覆 20 吋寬胎上緣之消光黑輪拱護板。",
+    "mat": "消光防刮聚合物"
+  },
+  "fender_flare_fr": {
+    "zh": "右前輪拱飾條",
+    "en": "Wheel Arch Trim FR",
+    "cat": "body",
+    "src": "est",
+    "desc": "包覆 20 吋寬胎上緣之消光黑輪拱護板。",
+    "mat": "消光防刮聚合物"
+  },
+  "fender_flare_rl": {
+    "zh": "左後輪拱飾條",
+    "en": "Wheel Arch Trim RL",
+    "cat": "body",
+    "src": "est",
+    "desc": "包覆 20 吋寬胎上緣之消光黑輪拱護板。",
+    "mat": "消光防刮聚合物"
+  },
+  "fender_flare_rr": {
+    "zh": "右後輪拱飾條",
+    "en": "Wheel Arch Trim RR",
+    "cat": "body",
+    "src": "est",
+    "desc": "包覆 20 吋寬胎上緣之消光黑輪拱護板。",
+    "mat": "消光防刮聚合物"
+  },
+  "rocker_panels": {
+    "zh": "雙側裙護板",
+    "en": "Side Rocker Panels",
+    "cat": "body",
+    "src": "est",
+    "desc": "保護 100 kWh 電池包兩側之加厚側裙護板。",
+    "mat": "消光防刮聚合物"
+  },
+  "aero_underbody": {
+    "zh": "底部平整空力護板",
+    "en": "Aero Underbody Panels",
+    "cat": "body",
+    "src": "est",
+    "desc": "全平整底盤整流護板，讓大型 SUV 仍具 Cd 0.24 低風阻係數。",
+    "mat": "增強複合護板"
+  },
+  "pillars_frame": {
+    "zh": "車頂雙鉸鏈脊樑與支柱骨架",
+    "en": "Roof Spine & Pillars",
+    "cat": "body",
+    "src": "teardown",
+    "desc": "鷹翼門中央高剛性雙鉸鏈承重脊樑＋硼鋼 A/B/C/D 柱，無傳統側邊車頂樑讓後排視野極度開闊。",
+    "mat": "熱成型硼鋼骨架"
+  },
+  "mirror_l": {
+    "zh": "左側後視鏡",
+    "en": "Side Mirror L",
+    "cat": "body",
+    "src": "official",
+    "desc": "展開外緣精確為 +1,135.5 mm（全車含鏡寬 2,271 mm）；支援收折（折鏡寬 2,072 mm）與隨左前門開啟。",
+    "mat": "烤漆殼＋防眩鏡片"
+  },
+  "mirror_r": {
+    "zh": "右側後視鏡",
+    "en": "Side Mirror R",
+    "cat": "body",
+    "src": "official",
+    "desc": "展開外緣精確為 -1,135.5 mm，隨右前電動門連動開啟。",
+    "mat": "烤漆殼＋防眩鏡片"
+  },
+  "hw4_cameras": {
+    "zh": "HW4 自動輔助駕駛鏡頭組",
+    "en": "HW4 Autopilot Cameras",
+    "cat": "body",
+    "src": "est",
+    "desc": "全車環景與前擋三鏡頭模組，支援 FSD 自動輔助駕駛。",
+    "mat": "亮黑光學模組"
+  },
+  "charge_port": {
+    "zh": "左後充電孔蓋",
+    "en": "Charge Port Door",
+    "cat": "body",
+    "src": "est",
+    "desc": "隱藏於左後尾燈側邊，支援 250 kW 超充。",
+    "mat": "亮黑飾蓋＋狀態 LED"
+  },
+  "windshield": {
+    "zh": "巨型全景延伸前擋 (Big Sky)",
+    "en": "Panoramic Windshield",
+    "cat": "glass",
+    "src": "official",
+    "desc": "量產車史上最大一體成型延伸前擋玻璃，自引擎蓋上緣一路越過前排乘客頭頂（頂點精確對齊 Medium 總高 1,680 mm）！",
+    "mat": "漸層隔熱夾層玻璃"
+  },
+  "glass_roof_rear": {
+    "zh": "第三排後段天窗玻璃",
+    "en": "Rear Cargo Glass Roof",
+    "cat": "glass",
+    "src": "est",
+    "desc": "銜接鷹翼門脊樑與後掀背尾門間之隔熱玻璃頂。",
+    "mat": "UV/IR 隔熱玻璃"
+  },
+  "rear_glass": {
+    "zh": "掀背尾門後擋玻璃",
+    "en": "Rear Liftgate Glass",
+    "cat": "glass",
+    "src": "est",
+    "desc": "隨電動尾門同步掀起的傾斜大視野後窗。",
+    "mat": "強化深色隔熱玻璃"
+  },
+  "win_fl": {
+    "zh": "左前無框車窗",
+    "en": "Door Glass FL",
+    "cat": "glass",
+    "src": "est",
+    "desc": "隨左前電動門連動旋開。",
+    "mat": "雙層隔音玻璃"
+  },
+  "win_fr": {
+    "zh": "右前無框車窗",
+    "en": "Door Glass FR",
+    "cat": "glass",
+    "src": "est",
+    "desc": "隨右前電動門連動旋開。",
+    "mat": "雙層隔音玻璃"
+  },
+  "win_rl": {
+    "zh": "左鷹翼門側弧車窗",
+    "en": "Falcon Wing Glass L",
+    "cat": "glass",
+    "src": "official",
+    "desc": "隨左鷹翼門下段一併彎折上掀的標誌性環繞車窗。",
+    "mat": "深色隔熱強化玻璃"
+  },
+  "win_rr": {
+    "zh": "右鷹翼門側弧車窗",
+    "en": "Falcon Wing Glass R",
+    "cat": "glass",
+    "src": "official",
+    "desc": "隨右鷹翼門下段連動開啟之環繞車窗。",
+    "mat": "深色隔熱強化玻璃"
+  },
+  "win_quarter_l": {
+    "zh": "左第三排固定三角窗",
+    "en": "3rd Row Quarter Glass L",
+    "cat": "glass",
+    "src": "est",
+    "desc": "確保 6 座第三排乘客依然保有充裕採光。",
+    "mat": "隱私隔熱玻璃"
+  },
+  "win_quarter_r": {
+    "zh": "右第三排固定三角窗",
+    "en": "3rd Row Quarter Glass R",
+    "cat": "glass",
+    "src": "est",
+    "desc": "右側第三排隱私三角窗。",
+    "mat": "隱私隔熱玻璃"
+  },
+  "headlights": {
+    "zh": "矩陣式 LED 主頭燈",
+    "en": "Matrix LED Headlights",
+    "cat": "light",
+    "src": "official",
+    "desc": "自適應光束主頭燈，內建銳利 L 型日行燈光刃。",
+    "mat": "矩陣式 LED"
+  },
+  "front_drl_bar": {
+    "zh": "LED 眉狀日行燈條",
+    "en": "Signature DRL Blades",
+    "cat": "light",
+    "src": "est",
+    "desc": "強化車頭旗艦寬闊視覺的銳利白光導光眉燈。",
+    "mat": "高亮度白光 LED"
+  },
+  "front_fog_lights": {
+    "zh": "前下霧燈與導光飾條",
+    "en": "Front Fog Lights",
+    "cat": "light",
+    "src": "est",
+    "desc": "整合於前保桿兩側氣簾入口內的低位置輔助霧燈。",
+    "mat": "白光 LED 霧燈"
+  },
+  "rear_lightbar": {
+    "zh": "Model X 尾燈與燻黑飾條",
+    "en": "Rear LED Taillights",
+    "cat": "light",
+    "src": "official",
+    "desc": "立體 LED 尾燈總成，隨掀背尾門一體設計。",
+    "mat": "紅光 LED 光帶"
+  },
+  "high_mount_stop": {
+    "zh": "高位第三煞車燈",
+    "en": "Center Stop Light",
+    "cat": "light",
+    "src": "est",
+    "desc": "位於主動尾翼下方之高亮度煞車燈條。",
+    "mat": "紅光 LED"
+  },
+  "frunk_tub": {
+    "zh": "前備箱儲物槽 (183 L)",
+    "en": "Frunk Tub (183 L)",
+    "cat": "cargo",
+    "src": "official",
+    "desc": "官方前備箱容積 183 L，寬深足以平放登機箱與露營器材。",
+    "mat": "耐衝擊複合塑槽"
+  },
+  "trunk_bay": {
+    "zh": "後行李廂空間 (最大 2,654 L)",
+    "en": "Rear Cargo Area",
+    "cat": "cargo",
+    "src": "official",
+    "desc": "6 座折疊後最大裝載容積可達 2,410–2,654 L（依量測基準）。",
+    "mat": "植絨耐磨內襯"
+  },
+  "sub_trunk": {
+    "zh": "後廂地板下隱蔽格",
+    "en": "Rear Sub-Trunk",
+    "cat": "cargo",
+    "src": "est",
+    "desc": "收納充電轉接頭、急救包與小型工具。",
+    "mat": "防水複合塑槽"
+  },
+  "tow_hitch": {
+    "zh": "原廠 2 吋拖車鉤座",
+    "en": "Factory Tow Hitch",
+    "cat": "cargo",
+    "src": "official",
+    "desc": "Model X Plaid 最大拖曳能力達 2,268 kg (5,000 lb)；拖曳模式自動升至最高懸吊。",
+    "mat": "結構碳鋼"
+  },
+  "cabin_floor": {
+    "zh": "三排平坦純電地坪",
+    "en": "Flat 3-Row Floor",
+    "cat": "cabin",
+    "src": "est",
+    "desc": "無排氣隆起的 6 座平坦地坪，提供第二排走道直通第三排。",
+    "mat": "聲學地毯"
+  },
+  "dashboard": {
+    "zh": "旗艦水平碳纖／白飾儀表台",
+    "en": "Flagship Dashboard",
+    "cat": "cabin",
+    "src": "est",
+    "desc": "寬闊開放的前景視野，配合無邊框出風口與環艙氛圍燈。",
+    "mat": "軟質皮面＋飾板"
+  },
+  "cabin_ambient": {
+    "zh": "環艙氛圍燈",
+    "en": "Ambient Lightbar",
+    "cat": "cabin",
+    "src": "est",
+    "desc": "可於動態面板即時切換 6 種座艙燈色。",
+    "mat": "RGB LED 光纖條"
+  },
+  "screen_front": {
+    "zh": "17 吋電動旋轉中控螢幕",
+    "en": "17\" Tilting Display",
+    "cat": "cabin",
+    "src": "official",
+    "desc": "官方 17 吋橫式 2200×1300 高亮觸控螢幕（約 376×222 mm），可電動左右偏轉。",
+    "mat": "鋼化防眩光螢幕"
+  },
+  "screen_cluster": {
+    "zh": "12.3 吋駕駛儀表螢幕",
+    "en": "12.3\" Instrument Cluster",
+    "cat": "cabin",
+    "src": "official",
+    "desc": "專為駕駛視野配置的全數位 12.3 吋儀表，顯示 AP 視覺與 Plaid 彈射動力曲線。",
+    "mat": "高解析度液晶儀表"
+  },
+  "screen_rear": {
+    "zh": "9.4 吋後排娛樂螢幕",
+    "en": "9.4\" Rear Display",
+    "cat": "cabin",
+    "src": "official",
+    "desc": "官方 9.4 吋後座專屬觸控螢幕（約 202×127 mm），整合空調與遊戲影音。",
+    "mat": "鋼化觸控螢幕"
+  },
+  "yoke_wheel": {
+    "zh": "Yoke 平頂矩形方向盤",
+    "en": "Yoke Steering Wheel",
+    "cat": "cabin",
+    "src": "official",
+    "desc": "Model X Plaid 招牌無上緣 Yoke 設計，讓 12.3 吋儀表與全景前擋視野完全無遮蔽。",
+    "mat": "真皮包覆＋觸控鍵"
+  },
+  "center_console": {
+    "zh": "中央扶手箱與滑蓋置杯",
+    "en": "Center Console",
+    "cat": "cabin",
+    "src": "est",
+    "desc": "雙手機無線快充板、大容量滑蓋置物箱。",
+    "mat": "軟質包覆＋絨面墊"
+  },
+  "seats_front_l": {
+    "zh": "左前運動通風駕駛座",
+    "en": "Front Seat L",
+    "cat": "cabin",
+    "src": "official",
+    "desc": "官方第一排頭部 1,059 mm、腿部 1,046 mm、肩寬 1,543 mm。",
+    "mat": "透氣素皮＋電動骨架"
+  },
+  "seats_front_r": {
+    "zh": "右前運動通風副駕座",
+    "en": "Front Seat R",
+    "cat": "cabin",
+    "src": "official",
+    "desc": "右前通風加熱座椅，獨立電動滑軌。",
+    "mat": "透氣素皮＋電動骨架"
+  },
+  "seats_row2_l": {
+    "zh": "左二排獨立船長椅",
+    "en": "2nd Row Captain L",
+    "cat": "cabin",
+    "src": "official",
+    "desc": "6 座版標配！官方二排頭部 1,040 mm、腿部 1,012 mm，單柱底座釋放超寬敞中央走道。",
+    "mat": "透氣素皮＋單柱電動座"
+  },
+  "seats_row2_r": {
+    "zh": "右二排獨立船長椅",
+    "en": "2nd Row Captain R",
+    "cat": "cabin",
+    "src": "official",
+    "desc": "右側獨立電動船長椅，鷹翼門全開後站姿進出極為從容。",
+    "mat": "透氣素皮＋單柱電動座"
+  },
+  "seats_row3": {
+    "zh": "第三排雙獨立折疊座椅",
+    "en": "3rd Row Twin Seats",
+    "cat": "cabin",
+    "src": "official",
+    "desc": "官方三排頭部 944 mm、腿部 820 mm、肩寬 1,033 mm；可 50/50 放平擴充後廂。",
+    "mat": "透氣素皮＋折疊鋼骨"
+  },
+  "audio_speakers": {
+    "zh": "22 揚聲器主動降噪音響",
+    "en": "22-Speaker Audio",
+    "cat": "cabin",
+    "src": "official",
+    "desc": "960W 22 揚聲器音響與道路主動降噪 (ANC) 系統。",
+    "mat": "複合單體＋重低音"
+  },
+  "battery_pack": {
+    "zh": "100 kWh 5 模組電池包外殼",
+    "en": "100 kWh Plaid Pack",
+    "cat": "powertrain",
+    "src": "teardown",
+    "desc": "Munro 拆解確認：Plaid 採用 5 組橫向壓鑄鋁隔離模組，總容量 100 kWh（可用 ~95 kWh），承受 2,300A 超過 1 MW 放電！",
+    "mat": "壓鑄鋁鋼結構箱體"
+  },
+  "cells_18650": {
+    "zh": "18650 圓柱電芯陣列 (×265)",
+    "en": "18650 Cell Matrix (x265)",
+    "cat": "powertrain",
+    "src": "teardown",
+    "desc": "Plaid 實車使用 7,920 顆 Panasonic 18650 電芯（110s72p，Ø18×65 mm，非 2170！）；此處以 InstancedMesh 繪製 265 顆 5 模組 1:1 比例陣列。",
+    "mat": "鍍鎳鋼殼 18650 電芯"
+  },
+  "hv_controller": {
+    "zh": "高壓匯流箱與橘色纜線",
+    "en": "HV Penthouse & Cables",
+    "cat": "powertrain",
+    "src": "teardown",
+    "desc": "支援 1 MW 以上瞬時放電電流之高壓銅排與 BMS 系統。",
+    "mat": "高壓絕緣橘色線束"
+  },
+  "motor_front": {
+    "zh": "前碳纖轉子永磁馬達",
+    "en": "Front Carbon-Sleeve Motor",
+    "cat": "powertrain",
+    "src": "teardown",
+    "desc": "Plaid 前軸碳纖維包覆轉子永磁同步馬達，轉速突破 20,000 rpm。",
+    "mat": "壓鑄鋁殼＋碳纖轉子"
+  },
+  "motor_rear_dual": {
+    "zh": "後雙碳纖轉子 Plaid 馬達",
+    "en": "Rear Dual Plaid Motors",
+    "cat": "powertrain",
+    "src": "teardown",
+    "desc": "旗艦雙獨立後碳纖轉子永磁馬達，綜效 1,020 hp（0-100 km/h 2.6 秒），具備即時雙輪扭力向量分配！",
+    "mat": "壓鑄鋁殼＋SiC 逆變器"
+  },
+  "heat_pump_radiator": {
+    "zh": "加大熱泵與雙風扇水箱",
+    "en": "Plaid Thermal Module",
+    "cat": "powertrain",
+    "src": "teardown",
+    "desc": "專為連續彈射起步與 1 MW 高功率放電設計之加強版熱泵散熱模組。",
+    "mat": "釺焊鋁散熱排"
+  },
+  "cooling_lines": {
+    "zh": "電池雙迴路冷卻管路",
+    "en": "Coolant Manifolds",
+    "cat": "powertrain",
+    "src": "est",
+    "desc": "串聯三具碳纖馬達與 100 kWh 電池包液冷迴路。",
+    "mat": "陽極鋁製冷卻管"
+  },
+  "subframe_front": {
+    "zh": "前鋁合金副車架與避震塔",
+    "en": "Front Aluminum Subframe",
+    "cat": "chassis",
+    "src": "teardown",
+    "desc": "輕量化高剛性鋁合金壓鑄前結構。",
+    "mat": "壓鑄鋁合金"
+  },
+  "subframe_rear": {
+    "zh": "後鋁合金副車架與承載樑",
+    "en": "Rear Aluminum Subframe",
+    "cat": "chassis",
+    "src": "teardown",
+    "desc": "承載後雙 Plaid 馬達與 2,268 kg 拖車鉤負載。",
+    "mat": "壓鑄鋁合金"
+  },
+  "air_tank_compressor": {
+    "zh": "氣壓懸吊儲氣罐與壓縮機",
+    "en": "Air Suspension Tank",
+    "cat": "chassis",
+    "src": "est",
+    "desc": "驅動三段智慧氣壓懸吊（離地 146 / 166 / 206 mm，總行程 60 mm）。",
+    "mat": "高壓鋼罐＋空壓機"
+  },
+  "steering_rack": {
+    "zh": "電動輔助轉向機",
+    "en": "EPS Steering Rack",
+    "cat": "chassis",
+    "src": "est",
+    "desc": "可變齒比電動轉向機，動態示範前輪 ±26° 偏轉。",
+    "mat": "合金鋼殼"
+  },
+  "air_strut_fl": {
+    "zh": "左前自適應氣壓避震支柱",
+    "en": "Air Strut FL",
+    "cat": "chassis",
+    "src": "official",
+    "desc": "主動式阻尼氣壓避震（Low 146 / Medium 166 / High 206 mm），切換懸吊高度時支柱會即時伸縮！",
+    "mat": "雙室空氣彈簧＋陽極塔頂"
+  },
+  "air_strut_fr": {
+    "zh": "右前自適應氣壓避震支柱",
+    "en": "Air Strut FR",
+    "cat": "chassis",
+    "src": "official",
+    "desc": "主動式阻尼氣壓避震（Low 146 / Medium 166 / High 206 mm），切換懸吊高度時支柱會即時伸縮！",
+    "mat": "雙室空氣彈簧＋陽極塔頂"
+  },
+  "air_strut_rl": {
+    "zh": "左後自適應氣壓避震支柱",
+    "en": "Air Strut RL",
+    "cat": "chassis",
+    "src": "official",
+    "desc": "主動式阻尼氣壓避震（Low 146 / Medium 166 / High 206 mm），切換懸吊高度時支柱會即時伸縮！",
+    "mat": "雙室空氣彈簧＋陽極塔頂"
+  },
+  "air_strut_rr": {
+    "zh": "右後自適應氣壓避震支柱",
+    "en": "Air Strut RR",
+    "cat": "chassis",
+    "src": "official",
+    "desc": "主動式阻尼氣壓避震（Low 146 / Medium 166 / High 206 mm），切換懸吊高度時支柱會即時伸縮！",
+    "mat": "雙室空氣彈簧＋陽極塔頂"
+  },
+  "control_arms_f": {
+    "zh": "前鍛造鋁雙 A 臂",
+    "en": "Front Double Wishbone",
+    "cat": "chassis",
+    "src": "est",
+    "desc": "強化前懸吊上下叉臂。",
+    "mat": "鍛造鋁合金"
+  },
+  "control_arms_r": {
+    "zh": "後多連桿懸吊",
+    "en": "Rear Multi-Link Arms",
+    "cat": "chassis",
+    "src": "est",
+    "desc": "承載 1,020 hp 瞬時彈射載荷之強化後連桿。",
+    "mat": "鍛造鋁合金"
+  },
+  "half_shafts_f": {
+    "zh": "前等速傳動半軸",
+    "en": "Front Half Shafts",
+    "cat": "chassis",
+    "src": "est",
+    "desc": "強化型前輪 CV 傳動軸。",
+    "mat": "高強合金鋼"
+  },
+  "half_shafts_r": {
+    "zh": "後等速傳動半軸",
+    "en": "Rear Half Shafts",
+    "cat": "chassis",
+    "src": "est",
+    "desc": "承載雙後 Plaid 馬達巨額扭力輸出。",
+    "mat": "強化合金鋼"
+  },
+  "sway_bars": {
+    "zh": "前後防傾桿",
+    "en": "Anti-Roll Sway Bars",
+    "cat": "chassis",
+    "src": "est",
+    "desc": "抑制寬體大型 SUV 高速過彎側傾。",
+    "mat": "彈簧鋼"
+  },
+  "wheel_fl": {
+    "zh": "左前 20 吋輪胎與輪圈",
+    "en": "Wheel FL (265/45R20)",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "官方前配 265/45R20（OD 746.5 mm，貼地 Y=0），20×9.0J ET40，5×120 mm CB64.1。",
+    "mat": "四季胎＋20 吋合金圈"
+  },
+  "wheel_fr": {
+    "zh": "右前 20 吋輪胎與輪圈",
+    "en": "Wheel FR (265/45R20)",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "官方前輪距 1,705 mm（輪心 ±852.5 mm）。",
+    "mat": "四季胎＋20 吋合金圈"
+  },
+  "wheel_rl": {
+    "zh": "左後 20 吋寬胎與輪圈",
+    "en": "Wheel RL (275/45R20)",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "官方前後配後寬胎 275/45R20（OD 755.5 mm，貼地 Y=0），20×10.0J ET35！",
+    "mat": "四季寬胎＋10J 合金圈"
+  },
+  "wheel_rr": {
+    "zh": "右後 20 吋寬胎與輪圈",
+    "en": "Wheel RR (275/45R20)",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "官方後輪距 1,710 mm（輪心 ±855.0 mm）。",
+    "mat": "四季寬胎＋10J 合金圈"
+  },
+  "aero_cover_fl": {
+    "zh": "左前 Cyberstream 氣動輪蓋",
+    "en": "Cyberstream Cover FL",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "原廠五芒渦流空力輪蓋，可於「動態」一鍵拆卸檢視 5×120 螺帽與紅色 Brembo 卡鉗！",
+    "mat": "ABS 消光空力護蓋"
+  },
+  "aero_cover_fr": {
+    "zh": "右前 Cyberstream 氣動輪蓋",
+    "en": "Cyberstream Cover FR",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "原廠五芒渦流空力輪蓋，可於「動態」一鍵拆卸檢視 5×120 螺帽與紅色 Brembo 卡鉗！",
+    "mat": "ABS 消光空力護蓋"
+  },
+  "aero_cover_rl": {
+    "zh": "左後 Cyberstream 氣動輪蓋",
+    "en": "Cyberstream Cover RL",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "原廠五芒渦流空力輪蓋，可於「動態」一鍵拆卸檢視 5×120 螺帽與紅色 Brembo 卡鉗！",
+    "mat": "ABS 消光空力護蓋"
+  },
+  "aero_cover_rr": {
+    "zh": "右後 Cyberstream 氣動輪蓋",
+    "en": "Cyberstream Cover RR",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "原廠五芒渦流空力輪蓋，可於「動態」一鍵拆卸檢視 5×120 螺帽與紅色 Brembo 卡鉗！",
+    "mat": "ABS 消光空力護蓋"
+  },
+  "brake_fl": {
+    "zh": "左前 Plaid 煞車碟與紅卡鉗",
+    "en": "Plaid Brake FL",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "官方 Model X Plaid 煞車碟 Ø395×32 mm，配紅色塗裝 4 活塞固定式 Brembo 卡鉗。",
+    "mat": "通風大碟盤＋Plaid 紅卡鉗"
+  },
+  "hub_knuckle_fl": {
+    "zh": "左前轉向節羊角",
+    "en": "Hub Knuckle FL",
+    "cat": "wheel",
+    "src": "est",
+    "desc": "鋁合金轉向節與重載輪軸軸承座。",
+    "mat": "鍛造鋁合金"
+  },
+  "brake_fr": {
+    "zh": "右前 Plaid 煞車碟與紅卡鉗",
+    "en": "Plaid Brake FR",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "官方 Model X Plaid 煞車碟 Ø395×32 mm，配紅色塗裝 4 活塞固定式 Brembo 卡鉗。",
+    "mat": "通風大碟盤＋Plaid 紅卡鉗"
+  },
+  "hub_knuckle_fr": {
+    "zh": "右前轉向節羊角",
+    "en": "Hub Knuckle FR",
+    "cat": "wheel",
+    "src": "est",
+    "desc": "鋁合金轉向節與重載輪軸軸承座。",
+    "mat": "鍛造鋁合金"
+  },
+  "brake_rl": {
+    "zh": "左後 Plaid 煞車碟與紅卡鉗",
+    "en": "Plaid Brake RL",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "官方 Model X Plaid 煞車碟 Ø365×28 mm，配紅色單活塞浮動卡鉗（整合電子手煞車）。",
+    "mat": "通風大碟盤＋Plaid 紅卡鉗"
+  },
+  "hub_knuckle_rl": {
+    "zh": "左後轉向節羊角",
+    "en": "Hub Knuckle RL",
+    "cat": "wheel",
+    "src": "est",
+    "desc": "鋁合金轉向節與重載輪軸軸承座。",
+    "mat": "鍛造鋁合金"
+  },
+  "brake_rr": {
+    "zh": "右後 Plaid 煞車碟與紅卡鉗",
+    "en": "Plaid Brake RR",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "官方 Model X Plaid 煞車碟 Ø365×28 mm，配紅色單活塞浮動卡鉗（整合電子手煞車）。",
+    "mat": "通風大碟盤＋Plaid 紅卡鉗"
+  },
+  "hub_knuckle_rr": {
+    "zh": "右後轉向節羊角",
+    "en": "Hub Knuckle RR",
+    "cat": "wheel",
+    "src": "est",
+    "desc": "鋁合金轉向節與重載輪軸軸承座。",
+    "mat": "鍛造鋁合金"
+  }
+}

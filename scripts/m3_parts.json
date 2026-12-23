@@ -1,0 +1,650 @@
+{
+  "front_fender_l": {
+    "zh": "左前低趴葉子板",
+    "en": "Front Fender L",
+    "cat": "body",
+    "src": "official",
+    "desc": "Highland 全新低風阻雕塑前翼子板（Cd 0.219），精確對齊官方車寬 1,848 mm（±924 mm）。",
+    "mat": "烈焰紅多層烤漆"
+  },
+  "front_fender_r": {
+    "zh": "右前低趴葉子板",
+    "en": "Front Fender R",
+    "cat": "body",
+    "src": "official",
+    "desc": "右側低趴流線前葉子板，定義官方車寬 1,848 mm。",
+    "mat": "烈焰紅多層烤漆"
+  },
+  "rear_quarter_l": {
+    "zh": "左後流線側圍",
+    "en": "Rear Quarter L",
+    "cat": "body",
+    "src": "official",
+    "desc": "房車寬肩後輪拱側圍，收束至一體式鴨尾行李廂蓋。",
+    "mat": "烈焰紅多層烤漆"
+  },
+  "rear_quarter_r": {
+    "zh": "右後流線側圍",
+    "en": "Rear Quarter R",
+    "cat": "body",
+    "src": "official",
+    "desc": "右側流線後輪拱側圍，精確對齊官方車寬 1,848 mm。",
+    "mat": "烈焰紅多層烤漆"
+  },
+  "door_fl": {
+    "zh": "左前無框隔音車門",
+    "en": "Front Door L",
+    "cat": "body",
+    "src": "official",
+    "desc": "Highland 新增雙層隔音玻璃與強化防側撞門扣；動態一鍵開啟 62°（含無框車窗與後視鏡）。",
+    "mat": "鋁合金外板＋環抱內飾"
+  },
+  "door_fr": {
+    "zh": "右前無框隔音車門",
+    "en": "Front Door R",
+    "cat": "body",
+    "src": "official",
+    "desc": "右前無框隔音車門總成，連動車窗與後視鏡。",
+    "mat": "鋁合金外板＋環抱內飾"
+  },
+  "door_rl": {
+    "zh": "左後無框隔音車門",
+    "en": "Rear Door L",
+    "cat": "body",
+    "src": "official",
+    "desc": "升級雙層聲學玻璃的後排無框車門，與前門連成一致的 RGB 環艙光線。",
+    "mat": "高張力鋼＋環抱內飾"
+  },
+  "door_rr": {
+    "zh": "右後無框隔音車門",
+    "en": "Rear Door R",
+    "cat": "body",
+    "src": "official",
+    "desc": "右後無框隔音車門總成。",
+    "mat": "高張力鋼＋環抱內飾"
+  },
+  "frunk_hood": {
+    "zh": "流線前備箱蓋 (88 L)",
+    "en": "Front Frunk Hood",
+    "cat": "body",
+    "src": "official",
+    "desc": "更俐落的 Highland 下壓式前蓋，掀開露出官方 88 L 前行李廂。",
+    "mat": "鋁合金烤漆"
+  },
+  "trunk_lid": {
+    "zh": "電動行李廂蓋 (整合 C 型燈座)",
+    "en": "Power Trunk Lid",
+    "cat": "body",
+    "src": "official",
+    "desc": "Highland 最大外觀變革：整個 C 型尾燈直接整合在電動尾廂蓋上，開啟時一併向上掀開（動態 64°）！",
+    "mat": "複合鋁鋼烤漆"
+  },
+  "front_bumper": {
+    "zh": "Highland 極簡前保險桿",
+    "en": "Front Bumper (Highland)",
+    "cat": "body",
+    "src": "official",
+    "desc": "取消霧燈並簡化為銳利氣簾線條，前緣精確落在 +2,360.0 mm。",
+    "mat": "烤漆保桿＋消光進氣罩"
+  },
+  "rear_bumper": {
+    "zh": "後保險桿與導流擴散器",
+    "en": "Rear Bumper & Diffuser",
+    "cat": "body",
+    "src": "official",
+    "desc": "後緣精確落在 -2,360.0 mm，結合大型消光五鰭擴散器，成就 0.219 超低風阻。",
+    "mat": "烤漆保桿＋消光擴散器"
+  },
+  "rocker_panels": {
+    "zh": "雙側裙空力護板",
+    "en": "Side Rocker Panels",
+    "cat": "body",
+    "src": "est",
+    "desc": "包覆電池包下緣並導流前輪亂流。",
+    "mat": "消光防刮聚合物"
+  },
+  "aero_underbody": {
+    "zh": "底部平整空力護板",
+    "en": "Aero Underbody Panels",
+    "cat": "body",
+    "src": "est",
+    "desc": "底盤全平整流護板，貼合 138 mm 官方離地基準。",
+    "mat": "玻璃纖維增強護板"
+  },
+  "pillars_frame": {
+    "zh": "A/B/C 柱與車頂鋼骨樑",
+    "en": "Pillars & Roof Frame",
+    "cat": "body",
+    "src": "est",
+    "desc": "全車亮黑無鍍鉻飾條窗框與硼鋼防翻滾橫樑。",
+    "mat": "高強度硼鋼＋亮黑飾條"
+  },
+  "mirror_l": {
+    "zh": "左側後視鏡",
+    "en": "Side Mirror L",
+    "cat": "body",
+    "src": "official",
+    "desc": "展開外緣精確為 +1,044.5 mm（官方含鏡寬 2,089 mm）；支援電動收折（折鏡寬 1,933 mm）。",
+    "mat": "烤漆殼＋防眩鏡片"
+  },
+  "mirror_r": {
+    "zh": "右側後視鏡",
+    "en": "Side Mirror R",
+    "cat": "body",
+    "src": "official",
+    "desc": "展開外緣精確為 -1,044.5 mm，隨右前無框車門連動开启。",
+    "mat": "烤漆殼＋防眩鏡片"
+  },
+  "hw4_cameras": {
+    "zh": "HW4 自動輔助駕駛鏡頭組",
+    "en": "HW4 Autopilot Cameras",
+    "cat": "body",
+    "src": "est",
+    "desc": "升級 500 萬畫素高解析鏡頭組，支援 FSD。",
+    "mat": "亮黑光學模組"
+  },
+  "charge_port": {
+    "zh": "左後充電孔蓋",
+    "en": "Charge Port Door",
+    "cat": "body",
+    "src": "est",
+    "desc": "左後翼整合式快充孔，最高支援 250 kW 超級充電。",
+    "mat": "亮黑飾蓋＋狀態 LED"
+  },
+  "tesla_badges": {
+    "zh": "TESLA 徽章與尾標字體",
+    "en": "Tesla Badges & Wordmark",
+    "cat": "body",
+    "src": "est",
+    "desc": "車頭 T 字徽標與 Highland 尾箱蓋鍍鉻 TESLA 字標。",
+    "mat": "鍍鉻金屬徽飾"
+  },
+  "windshield": {
+    "zh": "雙層隔音前擋玻璃",
+    "en": "Acoustic Windshield",
+    "cat": "glass",
+    "src": "official",
+    "desc": "高傾角低風阻聲學夾層玻璃。",
+    "mat": "雙層隔音夾層玻璃"
+  },
+  "glass_roof": {
+    "zh": "全景隔熱玻璃車頂",
+    "en": "Panoramic Glass Roof",
+    "cat": "glass",
+    "src": "official",
+    "desc": "頂點精確鎖定官方總高 1,442.0 mm！",
+    "mat": "UV/IR 鍍銀隔熱玻璃"
+  },
+  "rear_glass": {
+    "zh": "後擋斜背玻璃",
+    "en": "Rear Fastback Glass",
+    "cat": "glass",
+    "src": "est",
+    "desc": "延伸至行李廂前端的流線後擋玻璃。",
+    "mat": "強化隔熱玻璃"
+  },
+  "win_fl": {
+    "zh": "左前無框聲學車窗",
+    "en": "Door Glass FL",
+    "cat": "glass",
+    "src": "official",
+    "desc": "隨左前門連動旋開。",
+    "mat": "雙層聲學玻璃"
+  },
+  "win_fr": {
+    "zh": "右前無框聲學車窗",
+    "en": "Door Glass FR",
+    "cat": "glass",
+    "src": "official",
+    "desc": "隨右前門連動旋開。",
+    "mat": "雙層聲學玻璃"
+  },
+  "win_rl": {
+    "zh": "左後無框聲學車窗",
+    "en": "Door Glass RL",
+    "cat": "glass",
+    "src": "official",
+    "desc": "Highland 改款全車標配雙層隔音玻璃。",
+    "mat": "雙層聲學玻璃"
+  },
+  "win_rr": {
+    "zh": "右後無框聲學車窗",
+    "en": "Door Glass RR",
+    "cat": "glass",
+    "src": "official",
+    "desc": "右後雙層聲學玻璃。",
+    "mat": "雙層聲學玻璃"
+  },
+  "headlights": {
+    "zh": "Highland 銳利細長矩陣頭燈",
+    "en": "Highland Slim Headlights",
+    "cat": "light",
+    "src": "official",
+    "desc": "較改款前更纖細銳利的新世代矩陣式 LED 頭燈模組。",
+    "mat": "自適應矩陣 LED"
+  },
+  "front_drl_bar": {
+    "zh": "銳利眉狀日行燈條",
+    "en": "Highland DRL Blades",
+    "cat": "light",
+    "src": "official",
+    "desc": "整合於頭燈下緣的細長高辨識度 DRL 光刀。",
+    "mat": "高亮度白光 LED"
+  },
+  "rear_lightbar": {
+    "zh": "一體式 C 型 LED 尾燈",
+    "en": "Integrated C-Shape Tails",
+    "cat": "light",
+    "src": "official",
+    "desc": "Highland 招牌雙側 C 型發光燈條，直接固定於電動行李廂蓋上隨蓋上掀！",
+    "mat": "紅光 LED 光條"
+  },
+  "high_mount_stop": {
+    "zh": "高位第三煞車燈",
+    "en": "High-Mount Stop Light",
+    "cat": "light",
+    "src": "est",
+    "desc": "後擋頂緣 LED 煞車燈。",
+    "mat": "紅光 LED"
+  },
+  "frunk_tub": {
+    "zh": "前行李廂儲物槽 (88 L)",
+    "en": "Frunk Tub (88 L)",
+    "cat": "cargo",
+    "src": "official",
+    "desc": "官方前備箱容積 88 L，平整易於取放。",
+    "mat": "耐衝擊複合塑槽"
+  },
+  "trunk_bay": {
+    "zh": "後行李廂 (594 L)",
+    "en": "Rear Trunk (594 L)",
+    "cat": "cargo",
+    "src": "official",
+    "desc": "官方房車後廂容積 594 L（含下層儲物格），傾倒後座可擴至 977 L。",
+    "mat": "植絨耐磨內襯"
+  },
+  "sub_trunk": {
+    "zh": "後廂地板下隱蔽格",
+    "en": "Rear Sub-Trunk",
+    "cat": "cargo",
+    "src": "est",
+    "desc": "隱藏式收納深格。",
+    "mat": "防水複合塑槽"
+  },
+  "cabin_floor": {
+    "zh": "平坦座艙地板",
+    "en": "Flat Cabin Floor",
+    "cat": "cabin",
+    "src": "est",
+    "desc": "低重心純電平坦地坪。",
+    "mat": "聲學地毯"
+  },
+  "dashboard": {
+    "zh": "Highland 極簡環抱儀表台",
+    "en": "Highland Dashboard",
+    "cat": "cabin",
+    "src": "est",
+    "desc": "取消木紋飾板改以編織科技織布與簡約線條包覆。",
+    "mat": "織布＋軟質聚合物"
+  },
+  "cabin_ambient": {
+    "zh": "環艙 RGB 氛圍燈條",
+    "en": "Wrap-Around Ambient LED",
+    "cat": "cabin",
+    "src": "official",
+    "desc": "Highland 改款標誌性 256 色環繞氛圍燈；可於「動態」即時切換！",
+    "mat": "RGB 光纖導光條"
+  },
+  "screen_front": {
+    "zh": "15.4 吋前排中控螢幕",
+    "en": "15.4\" Center Touchscreen",
+    "cat": "cabin",
+    "src": "official",
+    "desc": "官方 15.4 吋高亮度窄邊框螢幕（約 341×192 mm），整合螢幕滑動換檔。",
+    "mat": "防眩光鋼化面板"
+  },
+  "screen_rear": {
+    "zh": "8.0 吋後排觸控螢幕",
+    "en": "8.0\" Rear Touchscreen",
+    "cat": "cabin",
+    "src": "official",
+    "desc": "官方 8.0 吋後排控制螢幕（約 177×100 mm），控制空調與影音串流。",
+    "mat": "鋼化觸控面板"
+  },
+  "steering_wheel": {
+    "zh": "無撥桿電容觸控方向盤",
+    "en": "Stalkless Steering Wheel",
+    "cat": "cabin",
+    "src": "official",
+    "desc": "取消傳統方向燈與排檔撥桿，整合觸控按鍵與雙金屬滾輪。",
+    "mat": "素皮＋觸控按鍵"
+  },
+  "center_console": {
+    "zh": "中央扶手箱與雙充座",
+    "en": "Center Console",
+    "cat": "cabin",
+    "src": "est",
+    "desc": "鋁質飾條雙滑蓋置物箱與雙無線充電板。",
+    "mat": "軟質包覆＋絨面墊"
+  },
+  "seats_front_l": {
+    "zh": "左前通風加熱座椅",
+    "en": "Front Seat L",
+    "cat": "cabin",
+    "src": "official",
+    "desc": "官方前排頭部 1,023 mm、腿部 1,084 mm、肩寬 1,441 mm；標配座椅通風與加熱。",
+    "mat": "打孔透氣素皮"
+  },
+  "seats_front_r": {
+    "zh": "右前通風加熱座椅",
+    "en": "Front Seat R",
+    "cat": "cabin",
+    "src": "official",
+    "desc": "對稱設計之通風加熱副駕座椅。",
+    "mat": "打孔透氣素皮"
+  },
+  "seats_rear": {
+    "zh": "後排三人座長椅",
+    "en": "Rear 60/40 Bench",
+    "cat": "cabin",
+    "src": "official",
+    "desc": "官方後排頭部 961 mm、腿部 877 mm、肩寬 1,376 mm。",
+    "mat": "透氣素皮＋摺疊鋼骨"
+  },
+  "audio_speakers": {
+    "zh": "17 揚聲器雙重低音音響",
+    "en": "17-Speaker Audio",
+    "cat": "cabin",
+    "src": "official",
+    "desc": "Long Range AWD 升級 17 揚聲器含雙重低音砲環繞音響。",
+    "mat": "複合振膜單體"
+  },
+  "battery_pack": {
+    "zh": "79 kWh 2170 電池包外殼",
+    "en": "79 kWh Battery Pack",
+    "cat": "powertrain",
+    "src": "teardown",
+    "desc": "底面貼合 138 mm 官方離地基準，內置 4 組縱向模組與高效液冷底板。",
+    "mat": "鋁鋼複合防護箱"
+  },
+  "cells_2170": {
+    "zh": "2170 圓柱電芯陣列 (×144)",
+    "en": "2170 Cell Matrix (x144)",
+    "cat": "powertrain",
+    "src": "teardown",
+    "desc": "實車約 4,416 顆 Ø21×70 mm 電芯；此處以 InstancedMesh 繪製 144 顆 1:1 比例陣列。",
+    "mat": "鍍鎳鋼殼圓柱電芯"
+  },
+  "hv_controller": {
+    "zh": "400V 高壓配電盒與纜線",
+    "en": "HV Penthouse & Cables",
+    "cat": "powertrain",
+    "src": "teardown",
+    "desc": "BMS 與前後驅動單元高壓動力線。",
+    "mat": "絕緣橘色高壓線束"
+  },
+  "motor_front": {
+    "zh": "前感應異步馬達",
+    "en": "Front Induction Motor",
+    "cat": "powertrain",
+    "src": "teardown",
+    "desc": "AWD 輔助感應驅動單元。",
+    "mat": "壓鑄鋁外殼"
+  },
+  "motor_rear": {
+    "zh": "後永磁同步主馬達",
+    "en": "Rear PM Motor & Inverter",
+    "cat": "powertrain",
+    "src": "teardown",
+    "desc": "AWD 綜效約 366 kW (~491–498 hp)，配碳化矽逆變器。",
+    "mat": "壓鑄鋁殼＋SiC 逆變器"
+  },
+  "heat_pump_radiator": {
+    "zh": "熱泵 Octovalve 與散熱排",
+    "en": "Heat Pump & Radiator",
+    "cat": "powertrain",
+    "src": "teardown",
+    "desc": "八通閥熱管理系統與前斜置冷卻散熱器。",
+    "mat": "釺焊鋁散熱排"
+  },
+  "cooling_lines": {
+    "zh": "電池冷卻鋁管",
+    "en": "Coolant Manifolds",
+    "cat": "powertrain",
+    "src": "est",
+    "desc": "串聯熱泵、電池與逆變器液冷管路。",
+    "mat": "陽極鋁管"
+  },
+  "subframe_front": {
+    "zh": "前鋁合金一體副車架",
+    "en": "Front Subframe Casting",
+    "cat": "chassis",
+    "src": "teardown",
+    "desc": "高剛性輕量鋁合金前結構件。",
+    "mat": "壓鑄鋁合金"
+  },
+  "subframe_rear": {
+    "zh": "後鋁合金一體壓鑄車體",
+    "en": "Rear Gigacasting",
+    "cat": "chassis",
+    "src": "teardown",
+    "desc": "一體壓鑄後車體大幅提升扭轉剛性與靜肅性。",
+    "mat": "免熱處理壓鑄鋁"
+  },
+  "steering_rack": {
+    "zh": "電動轉向機 (EPS)",
+    "en": "EPS Steering Rack",
+    "cat": "chassis",
+    "src": "est",
+    "desc": "轉向反應精準之房車調校齒比轉向機。",
+    "mat": "合金鋼殼"
+  },
+  "tie_rods_f": {
+    "zh": "前轉向拉桿",
+    "en": "Front Tie Rods",
+    "cat": "chassis",
+    "src": "est",
+    "desc": "連結轉向機與前轉向節。",
+    "mat": "鍛造合金鋼"
+  },
+  "strut_fl": {
+    "zh": "左前 FSD 減震支柱",
+    "en": "FSD Strut FL",
+    "cat": "chassis",
+    "src": "official",
+    "desc": "Highland 全新頻率感應減震器，兼顧過彎支撐與舒適濾震。",
+    "mat": "頻率感應阻尼筒"
+  },
+  "strut_fr": {
+    "zh": "右前 FSD 減震支柱",
+    "en": "FSD Strut FR",
+    "cat": "chassis",
+    "src": "official",
+    "desc": "Highland 全新頻率感應減震器，兼顧過彎支撐與舒適濾震。",
+    "mat": "頻率感應阻尼筒"
+  },
+  "strut_rl": {
+    "zh": "左後 FSD 減震支柱",
+    "en": "FSD Strut RL",
+    "cat": "chassis",
+    "src": "official",
+    "desc": "Highland 全新頻率感應減震器，兼顧過彎支撐與舒適濾震。",
+    "mat": "頻率感應阻尼筒"
+  },
+  "strut_rr": {
+    "zh": "右後 FSD 減震支柱",
+    "en": "FSD Strut RR",
+    "cat": "chassis",
+    "src": "official",
+    "desc": "Highland 全新頻率感應減震器，兼顧過彎支撐與舒適濾震。",
+    "mat": "頻率感應阻尼筒"
+  },
+  "control_arms_f": {
+    "zh": "前鍛造鋁雙 A 臂",
+    "en": "Front Double Wishbone",
+    "cat": "chassis",
+    "src": "est",
+    "desc": "運動化雙叉臂前懸吊。",
+    "mat": "鍛造鋁合金"
+  },
+  "control_arms_r": {
+    "zh": "後多連桿懸吊",
+    "en": "Rear Multi-Link Arms",
+    "cat": "chassis",
+    "src": "est",
+    "desc": "兼顧高速穩定性與操控感。",
+    "mat": "鍛造鋁合金"
+  },
+  "half_shafts_f": {
+    "zh": "前等速傳動半軸",
+    "en": "Front Half Shafts",
+    "cat": "chassis",
+    "src": "est",
+    "desc": "前輪驅動傳動軸。",
+    "mat": "高強合金鋼"
+  },
+  "half_shafts_r": {
+    "zh": "後等速傳動半軸",
+    "en": "Rear Half Shafts",
+    "cat": "chassis",
+    "src": "est",
+    "desc": "後輪驅動傳動軸。",
+    "mat": "高強合金鋼"
+  },
+  "sway_bars": {
+    "zh": "前後防傾桿",
+    "en": "Anti-Roll Sway Bars",
+    "cat": "chassis",
+    "src": "est",
+    "desc": "降低彎道側傾角。",
+    "mat": "彈簧鋼"
+  },
+  "wheel_fl": {
+    "zh": "左前 18 吋輪胎與輪圈",
+    "en": "Wheel FL (235/45R18)",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "官方 235/45R18（外徑 668.7 mm，底面精確貼地 Y=0），18×8.5J ET38，5×114.3 mm CB64.1，扭力 175 Nm。",
+    "mat": "靜音胎＋18 吋合金圈"
+  },
+  "wheel_fr": {
+    "zh": "右前 18 吋輪胎與輪圈",
+    "en": "Wheel FR (235/45R18)",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "官方前輪距 1,584 mm（輪心 ±792 mm）。",
+    "mat": "靜音胎＋18 吋合金圈"
+  },
+  "wheel_rl": {
+    "zh": "左後 18 吋輪胎與輪圈",
+    "en": "Wheel RL (235/45R18)",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "拆卸 Photon 氣動輪蓋可檢視 10 輻合金圈。",
+    "mat": "靜音胎＋18 吋合金圈"
+  },
+  "wheel_rr": {
+    "zh": "右後 18 吋輪胎與輪圈",
+    "en": "Wheel RR (235/45R18)",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "官方後輪距 1,584 mm。",
+    "mat": "靜音胎＋18 吋合金圈"
+  },
+  "aero_cover_fl": {
+    "zh": "左前 Photon 氣動輪蓋",
+    "en": "Photon Cover FL",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "Highland 原廠 18 吋低風阻 Photon 輪蓋，動態可一鍵拆卸。",
+    "mat": "ABS 消光空力護蓋"
+  },
+  "aero_cover_fr": {
+    "zh": "右前 Photon 氣動輪蓋",
+    "en": "Photon Cover FR",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "Highland 原廠 18 吋低風阻 Photon 輪蓋，動態可一鍵拆卸。",
+    "mat": "ABS 消光空力護蓋"
+  },
+  "aero_cover_rl": {
+    "zh": "左後 Photon 氣動輪蓋",
+    "en": "Photon Cover RL",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "Highland 原廠 18 吋低風阻 Photon 輪蓋，動態可一鍵拆卸。",
+    "mat": "ABS 消光空力護蓋"
+  },
+  "aero_cover_rr": {
+    "zh": "右後 Photon 氣動輪蓋",
+    "en": "Photon Cover RR",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "Highland 原廠 18 吋低風阻 Photon 輪蓋，動態可一鍵拆卸。",
+    "mat": "ABS 消光空力護蓋"
+  },
+  "brake_fl": {
+    "zh": "左前通風煞車碟與卡鉗",
+    "en": "Brake Assembly FL",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "官方通風煞車碟 Ø320×25 mm。",
+    "mat": "通風鑄鐵碟＋鋁卡鉗"
+  },
+  "hub_knuckle_fl": {
+    "zh": "左前轉向節羊角",
+    "en": "Hub Knuckle FL",
+    "cat": "wheel",
+    "src": "est",
+    "desc": "鋁合金轉向節與輪軸軸承座。",
+    "mat": "鍛造鋁合金"
+  },
+  "brake_fr": {
+    "zh": "右前通風煞車碟與卡鉗",
+    "en": "Brake Assembly FR",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "官方通風煞車碟 Ø320×25 mm。",
+    "mat": "通風鑄鐵碟＋鋁卡鉗"
+  },
+  "hub_knuckle_fr": {
+    "zh": "右前轉向節羊角",
+    "en": "Hub Knuckle FR",
+    "cat": "wheel",
+    "src": "est",
+    "desc": "鋁合金轉向節與輪軸軸承座。",
+    "mat": "鍛造鋁合金"
+  },
+  "brake_rl": {
+    "zh": "左後通風煞車碟與卡鉗",
+    "en": "Brake Assembly RL",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "官方通風煞車碟 Ø335×20 mm。",
+    "mat": "通風鑄鐵碟＋鋁卡鉗"
+  },
+  "hub_knuckle_rl": {
+    "zh": "左後轉向節羊角",
+    "en": "Hub Knuckle RL",
+    "cat": "wheel",
+    "src": "est",
+    "desc": "鋁合金轉向節與輪軸軸承座。",
+    "mat": "鍛造鋁合金"
+  },
+  "brake_rr": {
+    "zh": "右後通風煞車碟與卡鉗",
+    "en": "Brake Assembly RR",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "官方通風煞車碟 Ø335×20 mm。",
+    "mat": "通風鑄鐵碟＋鋁卡鉗"
+  },
+  "hub_knuckle_rr": {
+    "zh": "右後轉向節羊角",
+    "en": "Hub Knuckle RR",
+    "cat": "wheel",
+    "src": "est",
+    "desc": "鋁合金轉向節與輪軸軸承座。",
+    "mat": "鍛造鋁合金"
+  }
+}

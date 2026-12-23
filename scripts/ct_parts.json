@@ -1,0 +1,850 @@
+{
+  "front_fender_l": {
+    "zh": "左前不鏽鋼葉子板",
+    "en": "Front Fender L",
+    "cat": "body",
+    "src": "official",
+    "desc": "冷軋 30X 不鏽鋼外骨骼鈑件（官方車體板厚 1.4 mm），切出標誌性梯形輪拱開口；表面套用程序化拉絲金屬紋理。",
+    "mat": "30X 冷軋不鏽鋼 (1.4 mm)"
+  },
+  "front_fender_r": {
+    "zh": "右前不鏽鋼葉子板",
+    "en": "Front Fender R",
+    "cat": "body",
+    "src": "official",
+    "desc": "冷軋 30X 不鏽鋼外骨骼鈑件（官方車體板厚 1.4 mm），與左側對稱構成楔形車頭輪廓。",
+    "mat": "30X 冷軋不鏽鋼 (1.4 mm)"
+  },
+  "rear_quarter_l": {
+    "zh": "左後側圍與三角帆柱",
+    "en": "Rear Quarter & Sail L",
+    "cat": "body",
+    "src": "official",
+    "desc": "一體延伸至車尾的 1.4 mm 不鏽鋼側圍與 Sail Pillar 三角帆柱，形成 Cybertruck 招牌楔形直線；內部整合帆柱儲物空間。",
+    "mat": "30X 冷軋不鏽鋼 (1.4 mm)"
+  },
+  "rear_quarter_r": {
+    "zh": "右後側圍與三角帆柱",
+    "en": "Rear Quarter & Sail R",
+    "cat": "body",
+    "src": "official",
+    "desc": "右後側圍與三角帆柱，沿 -7.002° 斜率銜接電動捲簾與車尾燈條。",
+    "mat": "30X 冷軋不鏽鋼 (1.4 mm)"
+  },
+  "door_fl": {
+    "zh": "左前裝甲車門",
+    "en": "Front Door L",
+    "cat": "body",
+    "src": "official",
+    "desc": "官方門板厚度 1.8 mm 30X 不鏽鋼（較其他鈑件更厚，可直接吸收側撞能量），內層含雙色門飾板與扶手；支援「動態」一鍵開門 62°。",
+    "mat": "30X 不鏽鋼 (1.8 mm)＋雙色內飾"
+  },
+  "door_fr": {
+    "zh": "右前裝甲車門",
+    "en": "Front Door R",
+    "cat": "body",
+    "src": "official",
+    "desc": "官方門板厚度 1.8 mm 30X 不鏽鋼，與右前無框車窗、右後視鏡共用鉸鏈樞紐，可一鍵連動開啟。",
+    "mat": "30X 不鏽鋼 (1.8 mm)＋雙色內飾"
+  },
+  "door_rl": {
+    "zh": "左後裝甲車門",
+    "en": "Rear Door L",
+    "cat": "body",
+    "src": "official",
+    "desc": "左後 1.8 mm 不鏽鋼車門，採無把手按壓感應彈開設計，後窗隨門連動。",
+    "mat": "30X 不鏽鋼 (1.8 mm)＋雙色內飾"
+  },
+  "door_rr": {
+    "zh": "右後裝甲車門",
+    "en": "Rear Door R",
+    "cat": "body",
+    "src": "official",
+    "desc": "右後 1.8 mm 不鏽鋼車門，完整覆蓋後排乘員側護與雙色飾板。",
+    "mat": "30X 不鏽鋼 (1.8 mm)＋雙色內飾"
+  },
+  "frunk_hood": {
+    "zh": "電動前備箱蓋",
+    "en": "Powered Frunk Hood",
+    "cat": "body",
+    "src": "official",
+    "desc": "電動啟閉 30X 不鏽鋼前艙蓋（厚度 1.4 mm），開啟時可直接露出 200 L 前備箱與平整乘坐前檻；支援「動態」掀蓋 52°。",
+    "mat": "30X 冷軋不鏽鋼 (1.4 mm)"
+  },
+  "front_fascia": {
+    "zh": "前臉下嵌飾板",
+    "en": "Front Fascia Plate",
+    "cat": "body",
+    "src": "est",
+    "desc": "貫穿式前 DRL 日行燈下方深色拉絲面板，內凹安裝溝槽避免遮擋頭燈光刀與冷卻槽。",
+    "mat": "深色拉絲不鏽鋼＋消光護件"
+  },
+  "tonneau_cover": {
+    "zh": "電動鋁合金捲簾蓋",
+    "en": "Power Tonneau Cover",
+    "cat": "body",
+    "src": "official",
+    "desc": "22 片互鎖陽極處理鋁條組成的鎖閉式捲簾，沿 -7.002° 貨斗滑軌電動伸縮；開啟時真實裁切收進前壁捲簾鼓。",
+    "mat": "陽極處理鋁合金條片"
+  },
+  "tailgate": {
+    "zh": "電動尾門",
+    "en": "Powered Tailgate",
+    "cat": "body",
+    "src": "official",
+    "desc": "齊平官方車尾基準線 -2,841.45 mm（v3 精修移除突出誤差），內層含 7 道防滑加強筋與頂部防刮飾蓋；可向下翻平 90°。",
+    "mat": "30X 不鏽鋼＋SMC 複合內襯"
+  },
+  "cyberbeast_badge": {
+    "zh": "Cyberbeast 三頭犬徽章",
+    "en": "Cerberus Beast Badge",
+    "cat": "body",
+    "src": "est",
+    "desc": "三馬達旗艦專屬立體幾何三頭犬（Cerberus）浮雕徽章，v3 升級為底座＋三犬頭冠＋下劃線多層結構，隨尾門連動翻折。",
+    "mat": "深色拉絲鋼＋亮黑金屬"
+  },
+  "front_bumper": {
+    "zh": "前裝甲保險桿",
+    "en": "Front Armored Bumper",
+    "cat": "body",
+    "src": "official",
+    "desc": "前緣精確落在 +2,841.45 mm，整合下護板與四層通風柵；脫困模式 Extract 下接近角可達官方 39.9°。",
+    "mat": "重型複合防撞塑鋼"
+  },
+  "front_tow_hooks": {
+    "zh": "前雙拖車環",
+    "en": "Front Tow Hooks",
+    "cat": "body",
+    "src": "est",
+    "desc": "直接錨固於前壓鑄縱樑之雙重載鋼製救援拖車環。",
+    "mat": "高強度鍛造鋼"
+  },
+  "rear_bumper": {
+    "zh": "後裝甲保險桿",
+    "en": "Rear Armored Bumper",
+    "cat": "body",
+    "src": "official",
+    "desc": "後緣精確落在 -2,841.45 mm，內建牌照凹槽、雙側 LED 牌照燈與雙側登車踏階；Extract 離去角達官方 27.6°。",
+    "mat": "重型複合防撞塑鋼＋LED"
+  },
+  "hitch_receiver": {
+    "zh": "Class IV 拖車鉤座",
+    "en": "Class IV Tow Hitch",
+    "cat": "body",
+    "src": "official",
+    "desc": "2 吋方口拖車接收座、7-pin 電源插座與雙安全鏈掛環；Cyberbeast 官方最大拖曳能力 4,990 kg (11,000 lb)。",
+    "mat": "結構碳鋼"
+  },
+  "fender_flare_fl": {
+    "zh": "左前梯形輪拱護板",
+    "en": "Fender Flare FL",
+    "cat": "body",
+    "src": "official",
+    "desc": "決定官方不含鏡總車寬 2,031.6 mm 的外擴裝甲輪拱護板（±1,015.8 mm）。",
+    "mat": "消光防刮複合護板"
+  },
+  "fender_flare_fr": {
+    "zh": "右前梯形輪拱護板",
+    "en": "Fender Flare FR",
+    "cat": "body",
+    "src": "official",
+    "desc": "右前梯形裝甲輪拱護板，與左側共同定義不含鏡車寬 2,031.6 mm。",
+    "mat": "消光防刮複合護板"
+  },
+  "fender_flare_rl": {
+    "zh": "左後梯形輪拱護板",
+    "en": "Fender Flare RL",
+    "cat": "body",
+    "src": "official",
+    "desc": "左後輪拱護板，提供越野懸吊壓縮時之泥沙防護與輪胎包覆。",
+    "mat": "消光防刮複合護板"
+  },
+  "fender_flare_rr": {
+    "zh": "右後梯形輪拱護板",
+    "en": "Fender Flare RR",
+    "cat": "body",
+    "src": "official",
+    "desc": "右後輪拱護板，對齊官方車體外緣 ±1,015.8 mm。",
+    "mat": "消光防刮複合護板"
+  },
+  "rocker_panels": {
+    "zh": "雙側裙裝甲護板",
+    "en": "Side Rocker Panels",
+    "cat": "body",
+    "src": "est",
+    "desc": "保護電池包側邊撞擊區的重型側裙護板，底緣略高於 Medium 模式 257 mm 離地基準。",
+    "mat": "消光防刮複合護板"
+  },
+  "aero_underbody": {
+    "zh": "底部平整空力護板",
+    "en": "Aero Underbody Panels",
+    "cat": "body",
+    "src": "est",
+    "desc": "涵蓋前後副車架底部的全平擾流底板與 5 道後下擴散鰭片，降低底盤風阻並阻擋飛石。",
+    "mat": "耐磨強化複合護板"
+  },
+  "pillars_frame": {
+    "zh": "A/B/C 柱與車頂骨架",
+    "en": "Pillars & Roof Frame",
+    "cat": "body",
+    "src": "est",
+    "desc": "精確貼合單一傾角平面的 A/B/C 柱、車頂縱樑與四門隱藏式觸控開門鍵。",
+    "mat": "黑色亮面鋼骨飾條"
+  },
+  "hw4_cameras": {
+    "zh": "HW4 自動駕駛鏡頭組",
+    "en": "HW4 Autopilot Cameras",
+    "cat": "body",
+    "src": "est",
+    "desc": "包含前保桿魚眼鏡頭（v3 已齊平嵌入）、前擋頂部雙鏡頭 ADAS 模組、雙葉子板側鏡、雙 B 柱與後尾門鏡頭。",
+    "mat": "亮黑光學鏡頭模組"
+  },
+  "nfc_key_reader": {
+    "zh": "B 柱 NFC 鑰匙卡感應條",
+    "en": "B-Pillar NFC Reader",
+    "cat": "body",
+    "src": "est",
+    "desc": "v3 新增：精確貼合左右 B 柱外飾表面（誤差 ±1 mm），支援卡片鑰匙輕觸解鎖車輛。",
+    "mat": "黑色鋼琴烤漆感應條"
+  },
+  "mirror_l": {
+    "zh": "左三角形後視鏡",
+    "en": "Side Mirror L",
+    "cat": "body",
+    "src": "official",
+    "desc": "展開外緣精確為 -1,206.65 mm（全車展開總寬 2,413.3 mm）；支援「動態」72° 收折（對應官方折鏡寬 2,200.7 mm）並隨左前門連動。",
+    "mat": "消光外殼＋鍍銀鏡片"
+  },
+  "mirror_r": {
+    "zh": "右三角形後視鏡",
+    "en": "Side Mirror R",
+    "cat": "body",
+    "src": "official",
+    "desc": "展開外緣精確為 +1,206.65 mm（全車展開總寬 2,413.3 mm）；可一鍵收折或隨右前門連動開啟。",
+    "mat": "消光外殼＋鍍銀鏡片"
+  },
+  "gigawiper": {
+    "zh": "48 吋單支巨型雨刷",
+    "en": "48\" Gigawiper",
+    "cat": "body",
+    "src": "official",
+    "desc": "量產車史上最大單臂雨刷！官方維修規格膠條長 48 吋（1,220 mm），總掃掠臂長跨度約 62 吋；以 +25.10° 精確貼合裝甲前擋。",
+    "mat": "鋁合金臂＋氟橡膠膠條"
+  },
+  "charge_port": {
+    "zh": "NACS 充電孔",
+    "en": "NACS Charge Port",
+    "cat": "body",
+    "src": "est",
+    "desc": "隱藏於左後輪拱護板後緣上方，支援 800V 超充與 Powershare 11.5 kW V2H 反向供電至住宅。",
+    "mat": "護蓋飾板＋狀態 LED 環"
+  },
+  "sail_lockers": {
+    "zh": "帆柱雙側隱藏儲物艙",
+    "en": "Sail Pillar Lockers",
+    "cat": "body",
+    "src": "official",
+    "desc": "整合於貨斗兩側三角形 Sail Pillar 內的長形隱藏儲物艙，可收納拖車鉤、線材與隨車工具。",
+    "mat": "SMC 複合內襯箱"
+  },
+  "windshield": {
+    "zh": "一體式裝甲前擋玻璃",
+    "en": "Armored Windshield",
+    "cat": "glass",
+    "src": "official",
+    "desc": "單片巨型聲學夾層防碎玻璃，長約 1,671 mm、傾角 25.10°；玻璃透光率在 X 光透視與常態皆可清晰透見座艙。",
+    "mat": "多層夾層隔熱玻璃"
+  },
+  "glass_roof": {
+    "zh": "全景隔熱玻璃車頂",
+    "en": "Panoramic Glass Roof",
+    "cat": "glass",
+    "src": "official",
+    "desc": "無中樑大面積隔熱天幕，頂點精確鎖定 Medium 懸吊官方車高 1,793.8 mm（傾角 -7.00°）。",
+    "mat": "深色 UV/IR 隔熱玻璃"
+  },
+  "rear_window": {
+    "zh": "電動升降垂直後窗",
+    "en": "Power Rear Window",
+    "cat": "glass",
+    "src": "est",
+    "desc": "座艙與貨斗 Vault 間的垂直隔艙玻璃，提供後視視野並阻隔外界噪音。",
+    "mat": "夾層強化玻璃"
+  },
+  "win_fl": {
+    "zh": "左前無框裝甲車窗",
+    "en": "Door Glass FL",
+    "cat": "glass",
+    "src": "est",
+    "desc": "與左前車門完全共面的無框雙層隔音玻璃，隨車門鉸鏈同步旋開。",
+    "mat": "夾層聲學裝甲玻璃"
+  },
+  "win_fr": {
+    "zh": "右前無框裝甲車窗",
+    "en": "Door Glass FR",
+    "cat": "glass",
+    "src": "est",
+    "desc": "與右前車門完全共面的無框雙層隔音玻璃，隨車門鉸鏈同步旋開。",
+    "mat": "夾層聲學裝甲玻璃"
+  },
+  "win_rl": {
+    "zh": "左後無框裝甲車窗",
+    "en": "Door Glass RL",
+    "cat": "glass",
+    "src": "est",
+    "desc": "與左後車門共面的無框隔音玻璃，隨車門同步旋開。",
+    "mat": "夾層聲學裝甲玻璃"
+  },
+  "win_rr": {
+    "zh": "右後無框裝甲車窗",
+    "en": "Door Glass RR",
+    "cat": "glass",
+    "src": "est",
+    "desc": "與右後車門共面的無框隔音玻璃，隨車門同步旋開。",
+    "mat": "夾層聲學裝甲玻璃"
+  },
+  "front_drl_bar": {
+    "zh": "貫穿式前 LED 日行燈條",
+    "en": "Front DRL Lightbar",
+    "cat": "light",
+    "src": "est",
+    "desc": "橫貫車頭的銳利光刀日行燈（寬 1,910 mm），完整外露不被前備箱邊緣遮擋；可於「動態」切換頭尾燈亮度。",
+    "mat": "高亮度白光 LED 導光條"
+  },
+  "headlights": {
+    "zh": "下嵌矩陣式 LED 頭燈",
+    "en": "Matrix LED Headlights",
+    "cat": "light",
+    "src": "est",
+    "desc": "隱藏於前保桿上緣溝槽的雙側矩陣主照明模組；開啟頭燈時於展示地面投射光錐效果。",
+    "mat": "自發光矩陣 LED 模組"
+  },
+  "rear_lightbar": {
+    "zh": "貫穿式紅色尾燈條",
+    "en": "Rear LED Lightbar",
+    "cat": "light",
+    "src": "est",
+    "desc": "寬達 1,936 mm 的分段式紅色 LED 尾燈與雙側煞車光刃（v3 加入 5 道分段隔柵）。",
+    "mat": "高亮度紅光 LED 燈條"
+  },
+  "roof_marker_lights": {
+    "zh": "超寬車體法定示廓燈",
+    "en": "FMVSS Marker Lights",
+    "cat": "light",
+    "src": "official",
+    "desc": "因車寬超過 80 吋（2,031.6 mm）依北美 FMVSS 法規配置：前緣左右琥珀燈＋車尾中央三點紅燈。",
+    "mat": "琥珀／紅色 LED 標記燈"
+  },
+  "bed_lights": {
+    "zh": "貨斗雙側 LED 照明條",
+    "en": "Vault Bed LED Lights",
+    "cat": "light",
+    "src": "est",
+    "desc": "沿貨斗滑軌斜率安裝的雙條長距工作燈，夜晚關閉捲簾仍可照亮全貨斗。",
+    "mat": "冷白 LED 照明條"
+  },
+  "frunk_light": {
+    "zh": "前備箱 LED 照明條",
+    "en": "Frunk LED Light",
+    "cat": "light",
+    "src": "est",
+    "desc": "安裝於前備箱上緣內壁，開蓋自動點亮 200 L 前儲物槽。",
+    "mat": "冷白 LED 照明條"
+  },
+  "vault_bed": {
+    "zh": "Vault SMC 複合貨斗",
+    "en": "Vault Cargo Bed",
+    "cat": "cargo",
+    "src": "official",
+    "desc": "官方尺寸：地坪寬 1,295.4 mm (51\") 可平放 4×8 呎標準木板，長約 1,825–1,852 mm，前高 727.9 mm、後高 503.8 mm；上方容積 1,589 L。",
+    "mat": "SMC 強化複合材（免塗層防刮）"
+  },
+  "vault_ltrails": {
+    "zh": "貨斗雙側 L-Track 滑軌",
+    "en": "L-Track Cargo Rails",
+    "cat": "cargo",
+    "src": "official",
+    "desc": "貨斗兩側壁整合式陽極鋁合金 L-Track 滑軌，可安裝活動繫環、分層架與單車固定座。",
+    "mat": "陽極處理鋁合金"
+  },
+  "vault_outlets": {
+    "zh": "Powershare 電源插座面板",
+    "en": "Powershare AC Panel",
+    "cat": "cargo",
+    "src": "official",
+    "desc": "v3 精細還原：2 組 120V (NEMA 5-20)＋1 組 240V (NEMA 14-50，橘環)，全車外接總輸出 9.6 kW、V2H 備電最高 11.5 kW。",
+    "mat": "防水電工面板＋高壓識別環"
+  },
+  "vault_tie_downs": {
+    "zh": "D 型綁貨環與捲簾收納鼓",
+    "en": "D-Rings & Tonneau Canister",
+    "cat": "cargo",
+    "src": "est",
+    "desc": "v3 新增：貨斗四角重載鍛造鋼製 D 型錨環＋位於座艙隔板後方的電動捲簾鋁質捲收鼓。",
+    "mat": "鍛造合金鋼＋陽極鋁筒"
+  },
+  "smugglers_bay": {
+    "zh": "貨斗地板下防水暗格",
+    "en": "Smuggler's Bay",
+    "cat": "cargo",
+    "src": "official",
+    "desc": "官方容積 97 L（3.4 cu.ft.），位於貨斗尾端地坪下方，附排水孔可作冰桶或隱蔽儲物使用。",
+    "mat": "SMC 防水複合槽"
+  },
+  "frunk_tub": {
+    "zh": "前備箱內膽槽",
+    "en": "Frunk Storage Tub",
+    "cat": "cargo",
+    "src": "official",
+    "desc": "官方容積 200 L（7.1 cu.ft.），最大載重約 190–200 kg（420 lb），採平地入口方便搬運。",
+    "mat": "耐衝擊複合塑槽"
+  },
+  "frunk_struts": {
+    "zh": "前備箱電動撐桿與坐檻",
+    "en": "Frunk Struts & Bench Lip",
+    "cat": "cargo",
+    "src": "est",
+    "desc": "v3 新增：雙側電動液壓撐桿＋前保桿平整載物/坐臥前緣飾板（Cybertruck 經典長椅入口設計）。",
+    "mat": "合金撐桿＋防滑塑鋼"
+  },
+  "cabin_floor": {
+    "zh": "平坦地板與鋁合金踏板",
+    "en": "Flat Floor & Pedals",
+    "cat": "cabin",
+    "src": "est",
+    "desc": "無傳動軸隆起的全平坦座艙地坪，搭配拉絲鋁合金電門與煞車踏板。",
+    "mat": "防污地墊＋拉絲鋁合金"
+  },
+  "pedals_rest": {
+    "zh": "左腳金屬休息踏板",
+    "en": "Dead Pedal Footrest",
+    "cat": "cabin",
+    "src": "est",
+    "desc": "駕駛座左側斜置金屬休息踏板，維持激烈操駕與長途支撐性。",
+    "mat": "拉絲鋁合金"
+  },
+  "dashboard": {
+    "zh": "寬幅楔形儀表台",
+    "en": "Minimalist Dashboard",
+    "cat": "cabin",
+    "src": "est",
+    "desc": "與前擋角度呼應的水平極簡儀表台，配白色飾板與全寬隱藏式空調出風縫。",
+    "mat": "軟質聚合物＋白色飾板"
+  },
+  "cabin_ambient": {
+    "zh": "環繞式 RGB 氛圍燈條",
+    "en": "RGB Ambient Lightbar",
+    "cat": "cabin",
+    "src": "official",
+    "desc": "橫跨儀表台並延伸至四門的細長環繞氛圍燈；可於「動態」面板即時切換 6 種燈色！",
+    "mat": "RGB LED 光纖導條"
+  },
+  "screen_front": {
+    "zh": "18.5 吋前排中控螢幕",
+    "en": "18.5\" Center Display",
+    "cat": "cabin",
+    "src": "official",
+    "desc": "官方規格 18.5 吋無邊框觸控螢幕（16:9 約 410×231 mm），整合儀表、氣壓懸吊、線傳轉向與 Powershare 控制。",
+    "mat": "鋼化玻璃觸控面板"
+  },
+  "screen_rear": {
+    "zh": "9.4 吋後排乘客螢幕",
+    "en": "9.4\" Rear Display",
+    "cat": "cabin",
+    "src": "official",
+    "desc": "官方規格 9.4 吋後排控制螢幕（約 202×127 mm），支援後座空調、影音串流與電動調整。",
+    "mat": "鋼化玻璃觸控面板"
+  },
+  "steering_squircle": {
+    "zh": "Squircle 線傳方向盤",
+    "en": "Squircle Steer-by-Wire",
+    "cat": "cabin",
+    "src": "official",
+    "desc": "方圓形方向盤（約 350×245 mm），完全取消傳統機械轉向軸；官方線傳轉向左右死點僅 0.94 圈（~340°）。",
+    "mat": "皮革包覆＋電容觸控鍵"
+  },
+  "center_console": {
+    "zh": "裝甲楔形中央扶手箱",
+    "en": "Center Console",
+    "cat": "cabin",
+    "src": "est",
+    "desc": "前排深容積滑蓋置物箱與雙手機無線充電板，後端整合 9.4 吋螢幕與 2 組 120V 車內插座。",
+    "mat": "軟質聚合物＋絨面充電墊"
+  },
+  "seats_front_l": {
+    "zh": "左前駕駛座（通風加熱）",
+    "en": "Driver Seat L",
+    "cat": "cabin",
+    "src": "official",
+    "desc": "官方座艙空間：前排頭部 1,058.8 mm、腿部 1,041–1,044 mm、肩寬 1,608.0 mm；含側翼支撐與雙滑軌。",
+    "mat": "透氣素皮＋電動骨架"
+  },
+  "seats_front_r": {
+    "zh": "右前乘客座（通風加熱）",
+    "en": "Passenger Seat R",
+    "cat": "cabin",
+    "src": "official",
+    "desc": "對稱造型通風加熱座椅，完整呈現前排腿部與頭枕人體工學輪廓。",
+    "mat": "透氣素皮＋電動骨架"
+  },
+  "seats_rear": {
+    "zh": "後排三人長椅 (60/40)",
+    "en": "Rear Bench Seat",
+    "cat": "cabin",
+    "src": "official",
+    "desc": "官方後排頭部 991.9 mm、腿部 1,038.8 mm、肩寬 1,576.4 mm；椅墊可上掀釋放 1,533 L 垂直置物容積。",
+    "mat": "透氣素皮＋摺疊骨架"
+  },
+  "rearview_mirror": {
+    "zh": "數位電子後視鏡",
+    "en": "Digital Rearview Mirror",
+    "cat": "cabin",
+    "src": "est",
+    "desc": "內建尾門鏡頭即時串流的電子後視鏡，即使電動捲簾全閉仍保有後方視野。",
+    "mat": "防眩光液晶鏡模組"
+  },
+  "sun_visors": {
+    "zh": "雙側前擋遮陽板",
+    "en": "Sun Visors",
+    "cat": "cabin",
+    "src": "est",
+    "desc": "v3 新增：磁吸折疊式遮陽板，貼合大傾角前擋頂部橫樑。",
+    "mat": "深色織布包覆"
+  },
+  "audio_speakers": {
+    "zh": "15 揚聲器＋雙低音砲音響",
+    "en": "15-Speaker Audio System",
+    "cat": "cabin",
+    "src": "official",
+    "desc": "全車 15 具揚聲器（含雙重低音單體與主動降噪系統），呈現門板低音與後座重低音音箱配置。",
+    "mat": "複合音盆＋低音箱體"
+  },
+  "battery_4680": {
+    "zh": "4680 結構電池包外殼",
+    "en": "4680 Structural Pack",
+    "cat": "powertrain",
+    "src": "teardown",
+    "desc": "Cell-to-Body 結構電池殼體：總容量約 123 kWh、800V 架構（標稱 ~816V）、整包重約 721 kg，直接構成車身底盤剛性。",
+    "mat": "高強鋁鋼複合箱體"
+  },
+  "cells_4680": {
+    "zh": "4680 Cybercell 電芯陣列",
+    "en": "4680 Cell Matrix (x384)",
+    "cat": "powertrain",
+    "src": "teardown",
+    "desc": "v3 升級為 4 模組交錯蜂巢排列（實車為 1,344 顆 Ø46×80 mm 第二代電芯；此處以單一 InstancedMesh 高效繪製 384 顆 1:1 尺寸電芯）。",
+    "mat": "鍍鎳鋼殼圓柱電芯"
+  },
+  "battery_skid_plate": {
+    "zh": "電池包鋼製下護甲板",
+    "en": "Battery Skid Plate",
+    "cat": "powertrain",
+    "src": "est",
+    "desc": "v3 新增：覆蓋 4680 結構電池底部的加強防撞鋼板與四條磨耗滑肋，守護越野託底風險。",
+    "mat": "高強度沖壓護甲鋼"
+  },
+  "controller_48v": {
+    "zh": "800V 高壓盒與 48V 控制器",
+    "en": "800V HV & 48V Etherloop",
+    "cat": "powertrain",
+    "src": "teardown",
+    "desc": "橘色 800V Penthouse 匯流箱＋高壓電纜＋全球首創車規 48V Etherloop 低壓乙太環網架構控制器（大幅減少 70% 線束重量）。",
+    "mat": "高壓橘絕緣護套＋鋁殼"
+  },
+  "cooling_lines": {
+    "zh": "電池雙迴路冷卻鋁管",
+    "en": "Thermal Coolant Lines",
+    "cat": "powertrain",
+    "src": "est",
+    "desc": "串聯熱泵 Octovalve、前/後馬達與 4680 結構電池包的雙迴路冷卻管路。",
+    "mat": "陽極冷卻鋁管"
+  },
+  "motor_front": {
+    "zh": "前永磁同步馬達與逆變器",
+    "en": "Front Drive Unit (PM)",
+    "cat": "powertrain",
+    "src": "teardown",
+    "desc": "Cyberbeast 前軸永磁同步驅動單元＋減速箱＋800V 碳化矽 (SiC) 逆變器。",
+    "mat": "壓鑄鋁外殼＋銅線定子"
+  },
+  "motor_rear_dual": {
+    "zh": "後雙感應馬達總成",
+    "en": "Rear Dual Induction Unit",
+    "cat": "powertrain",
+    "src": "teardown",
+    "desc": "Cyberbeast 專屬雙後獨立感應馬達（全車綜效 845 hp / 630 kW，0-60 mph 2.6 秒），實現即時左右扭力向量分配！",
+    "mat": "壓鑄鋁外殼＋SiC 逆變器"
+  },
+  "heat_pump_radiator": {
+    "zh": "熱泵八通閥與雙風扇水箱",
+    "en": "Heat Pump & Radiator",
+    "cat": "powertrain",
+    "src": "est",
+    "desc": "車頭斜置雙層散熱排、雙散熱風扇與 Tesla Octovalve 熱管理核心。",
+    "mat": "釺焊鋁製散熱排"
+  },
+  "pcs_onboard_charger": {
+    "zh": "雙向車載充電器 PCS",
+    "en": "Bidirectional PCS Charger",
+    "cat": "powertrain",
+    "src": "official",
+    "desc": "整合交直流雙向轉換能力，支援最高 9.6 kW 外接 AC 負載與 11.5 kW Powershare 家庭備電。",
+    "mat": "鋁製水冷機殼"
+  },
+  "gigacasting_front": {
+    "zh": "前鋁合金一體壓鑄副車架",
+    "en": "Front Gigacasting",
+    "cat": "chassis",
+    "src": "teardown",
+    "desc": "大型高壓壓鑄鋁合金前車體（整合避震塔、防撞樑），v3 新增斜向抗剪加強肋、十字橫撐與前防撞潰縮盒。",
+    "mat": "免熱處理壓鑄鋁合金"
+  },
+  "gigacasting_rear": {
+    "zh": "後鋁合金一體壓鑄車體",
+    "en": "Rear Gigacasting",
+    "cat": "chassis",
+    "src": "teardown",
+    "desc": "由德州工廠 9,000 噸 IDRA Giga Press 一體壓鑄成型！v3 新增 8 道側向補強肋與底部交叉加強樑。",
+    "mat": "9,000 噸壓鑄鋁合金"
+  },
+  "air_tank_compressor": {
+    "zh": "氣壓懸吊儲氣罐與空壓機",
+    "en": "Air Suspension Tank",
+    "cat": "chassis",
+    "src": "est",
+    "desc": "為 6 段自適應氣壓避震提供快速充排氣壓縮空氣，實現 205 mm 總行程高低切換。",
+    "mat": "無縫高壓鋼罐＋鋁泵體"
+  },
+  "steer_by_wire_rack": {
+    "zh": "前線傳轉向機",
+    "en": "Steer-by-Wire Rack",
+    "cat": "chassis",
+    "src": "official",
+    "desc": "全電子雙冗餘前軸轉向執行機，支援車速可變齒比與僅 0.94 圈左右死點；可於「動態」示範即時轉向。",
+    "mat": "合金鋼機殼＋雙冗餘馬達"
+  },
+  "rws_actuator": {
+    "zh": "後輪 ±10° 主動轉向器",
+    "en": "Rear-Wheel Steering",
+    "cat": "chassis",
+    "src": "official",
+    "desc": "官方規格後輪主動轉向約 ±10°！使 5.68 公尺巨獸迴轉直徑縮至僅 13.25 m（43.5 ft）；「動態」支援前後反向轉向示範。",
+    "mat": "電動絲桿執行器＋合金鋼"
+  },
+  "tie_rods_f": {
+    "zh": "前轉向拉桿與防塵套",
+    "en": "Front Tie Rods",
+    "cat": "chassis",
+    "src": "est",
+    "desc": "v3 新增：連結前線傳轉向機與左右轉向節羊角的鍛造拉桿與波紋防塵套。",
+    "mat": "鍛造合金鋼＋橡膠套"
+  },
+  "tie_rods_r": {
+    "zh": "後轉向拉桿與防塵套",
+    "en": "Rear Tie Rods",
+    "cat": "chassis",
+    "src": "est",
+    "desc": "v3 新增：連結後輪主動轉向執行器與後轉向節的獨立拉桿總成。",
+    "mat": "鍛造合金鋼＋橡膠套"
+  },
+  "air_strut_fl": {
+    "zh": "左前自適應氣壓避震",
+    "en": "Air Strut FL",
+    "cat": "chassis",
+    "src": "official",
+    "desc": "雙氣室自適應氣壓支柱（6 段離地高 202–407 mm）；切換「動態」氣壓懸吊時支柱本體會即時伸縮！",
+    "mat": "空氣彈簧囊＋陽極塔頂"
+  },
+  "air_strut_fr": {
+    "zh": "右前自適應氣壓避震",
+    "en": "Air Strut FR",
+    "cat": "chassis",
+    "src": "official",
+    "desc": "隨 6 段氣壓懸吊模式即時伸縮，支援 Entry/Exit 到 Extract 全地形離地高切換。",
+    "mat": "空氣彈簧囊＋陽極塔頂"
+  },
+  "air_strut_rl": {
+    "zh": "左後自適應氣壓避震",
+    "en": "Air Strut RL",
+    "cat": "chassis",
+    "src": "official",
+    "desc": "左後雙氣室氣壓避震支柱，維持載重水平與高強度越野緩衝。",
+    "mat": "空氣彈簧囊＋陽極塔頂"
+  },
+  "air_strut_rr": {
+    "zh": "右後自適應氣壓避震",
+    "en": "Air Strut RR",
+    "cat": "chassis",
+    "src": "official",
+    "desc": "右後雙氣室氣壓避震支柱，與左側獨立調節阻尼。",
+    "mat": "空氣彈簧囊＋陽極塔頂"
+  },
+  "control_arms_f": {
+    "zh": "前鍛造鋁雙 A 臂懸吊",
+    "en": "Front Control Arms",
+    "cat": "chassis",
+    "src": "est",
+    "desc": "前輪上下雙叉臂結構，承受越野落地與 845 hp 彈射加速載荷。",
+    "mat": "鍛造鋁合金"
+  },
+  "control_arms_r": {
+    "zh": "後鍛造鋁雙 A 臂懸吊",
+    "en": "Rear Control Arms",
+    "cat": "chassis",
+    "src": "est",
+    "desc": "後輪多連桿／雙 A 臂幾何，相容 ±10° 後輪轉向大擺角。",
+    "mat": "鍛造鋁合金"
+  },
+  "half_shafts_f": {
+    "zh": "前等速傳動半軸",
+    "en": "Front Half Shafts",
+    "cat": "chassis",
+    "src": "est",
+    "desc": "將前永磁馬達扭力傳遞至前輪軸心，兩端附 CV 萬向節防塵套。",
+    "mat": "高強合金鋼＋橡膠套"
+  },
+  "half_shafts_r": {
+    "zh": "後等速傳動半軸",
+    "en": "Rear Half Shafts",
+    "cat": "chassis",
+    "src": "est",
+    "desc": "將雙後馬達獨立扭力輸出傳遞至左右後輪，承受極大扭力負載。",
+    "mat": "高強合金鋼＋橡膠套"
+  },
+  "sway_bars": {
+    "zh": "前後防傾桿",
+    "en": "Anti-Roll Sway Bars",
+    "cat": "chassis",
+    "src": "est",
+    "desc": "抑制高重心皮卡過彎側傾的前後鋼製扭力穩定桿。",
+    "mat": "高彈性彈簧鋼"
+  },
+  "wheel_fl": {
+    "zh": "左前 35 吋輪胎與輪圈",
+    "en": "Wheel FL (285/65R20)",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "官方 LT285/65R20（理論外徑 878.5 mm，底面精確貼地 Y=0），20×9.0J ET58.5 mm；v3 升級 36 塊全地形胎塊＋6×139.7 mm M14 螺帽＋氣嘴！",
+    "mat": "全地形橡膠胎＋20 吋合金圈"
+  },
+  "wheel_fr": {
+    "zh": "右前 35 吋輪胎與輪圈",
+    "en": "Wheel FR (285/65R20)",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "官方輪距 1,772.0 mm（輪心 ±886.0 mm），軸距 3,635.0 mm；中心孔 Ø84.1 mm，鎖附扭力 205 Nm (151 lb-ft)。",
+    "mat": "全地形橡膠胎＋20 吋合金圈"
+  },
+  "wheel_rl": {
+    "zh": "左後 35 吋輪胎與輪圈",
+    "en": "Wheel RL (285/65R20)",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "後輪隨「動態」轉向示範與前輪反向 ±10° 偏轉，拆卸氣動輪蓋可近看 6 孔螺帽與 7 輻裸圈。",
+    "mat": "全地形橡膠胎＋20 吋合金圈"
+  },
+  "wheel_rr": {
+    "zh": "右後 35 吋輪胎與輪圈",
+    "en": "Wheel RR (285/65R20)",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "全地形胎塊與 7 輻輪圈，外徑 878.5 mm、胎寬 285 mm，貼齊地面基準線。",
+    "mat": "全地形橡膠胎＋20 吋合金圈"
+  },
+  "aero_cover_fl": {
+    "zh": "左前 Cyber 氣動輪圈蓋",
+    "en": "Aero Cover FL",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "v3 升級尖銳 7 刃輻射幾何＋外護環造型，與胎肩完美對齊；可於「動態」一鍵拔除露出裸圈與煞車！",
+    "mat": "高韌性消光複合材質"
+  },
+  "aero_cover_fr": {
+    "zh": "右前 Cyber 氣動輪圈蓋",
+    "en": "Aero Cover FR",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "7 角氣動導流蓋，降低高速巡航亂流風阻；支援一鍵拆卸。",
+    "mat": "高韌性消光複合材質"
+  },
+  "aero_cover_rl": {
+    "zh": "左後 Cyber 氣動輪圈蓋",
+    "en": "Aero Cover RL",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "與後輪轉動及 ±10° 轉向同步，支援一鍵拆卸檢視內部結構。",
+    "mat": "高韌性消光複合材質"
+  },
+  "aero_cover_rr": {
+    "zh": "右後 Cyber 氣動輪圈蓋",
+    "en": "Aero Cover RR",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "與右後輪同步，展現 Cybertruck 標誌性稜角輪外觀。",
+    "mat": "高韌性消光複合材質"
+  },
+  "brake_fl": {
+    "zh": "左前 4 活塞碟煞總成",
+    "en": "Front Brake L",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "官方 Service Manual 規格：Ø351×32 mm 通風碟＋4 活塞固定式卡鉗（v3 新增中心盤帽與雙橋活塞凸起）。",
+    "mat": "鑄鐵通風碟＋鋁質固定卡鉗"
+  },
+  "brake_fr": {
+    "zh": "右前 4 活塞碟煞總成",
+    "en": "Front Brake R",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "官方規格：Ø351×32 mm 通風碟＋4 活塞固定式卡鉗，隨右前轉向節轉向而不隨輪旋轉。",
+    "mat": "鑄鐵通風碟＋鋁質固定卡鉗"
+  },
+  "brake_rl": {
+    "zh": "左後碟煞＋電子手煞車",
+    "en": "Rear Brake L (EPB)",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "官方規格：Ø356×23 mm 碟盤＋單活塞浮動卡鉗整合電子手煞車致動馬達 (EPB，v3 已還原圓柱馬達殼)。",
+    "mat": "鑄鐵碟盤＋EPB 浮動卡鉗"
+  },
+  "brake_rr": {
+    "zh": "右後碟煞＋電子手煞車",
+    "en": "Rear Brake R (EPB)",
+    "cat": "wheel",
+    "src": "official",
+    "desc": "官方規格：Ø356×23 mm 碟盤＋單活塞浮動卡鉗整合 EPB。",
+    "mat": "鑄鐵碟盤＋EPB 浮動卡鉗"
+  },
+  "hub_knuckle_fl": {
+    "zh": "左前轉向節羊角",
+    "en": "Steering Knuckle FL",
+    "cat": "wheel",
+    "src": "est",
+    "desc": "承載輪轂軸承、上下 A 臂球頭與前線傳轉向拉桿之核心鋁合金結構件。",
+    "mat": "鍛造鋁合金"
+  },
+  "hub_knuckle_fr": {
+    "zh": "右前轉向節羊角",
+    "en": "Steering Knuckle FR",
+    "cat": "wheel",
+    "src": "est",
+    "desc": "承載右前輪轂與煞車卡鉗固定座。",
+    "mat": "鍛造鋁合金"
+  },
+  "hub_knuckle_rl": {
+    "zh": "左後轉向節羊角",
+    "en": "Rear Knuckle RL",
+    "cat": "wheel",
+    "src": "est",
+    "desc": "特殊後輪轉向幾何羊角，支援 ±10° 偏轉同時保持傳動半軸順暢。",
+    "mat": "鍛造鋁合金"
+  },
+  "hub_knuckle_rr": {
+    "zh": "右後轉向節羊角",
+    "en": "Rear Knuckle RR",
+    "cat": "wheel",
+    "src": "est",
+    "desc": "對稱右後轉向節與輪軸軸承座。",
+    "mat": "鍛造鋁合金"
+  }
+}

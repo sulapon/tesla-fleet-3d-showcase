@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b1018" />
+  <title>Tesla 全車系 3D 互動展示 · Cybertruck / Model Y / X / 3</title>
+  <style>/*__INLINE_CSS__*/</style>
+</head>
+<body>
+  <div id="app">
+    <canvas id="scene"></canvas>
+
+    <!-- Loading Overlay -->
+    <div id="loading" class="loading">
+      <div class="spinner"></div>
+      <div id="loadingText" class="loading-text">載入 3D 展間…</div>
+    </div>
+
+    <!-- Top Header + Vehicle Switcher -->
+    <header class="topbar">
+      <div class="brand-row">
+        <div class="brand">
+          <span class="brand-dot" id="brandDot"></span>
+          <span class="brand-title" id="vehicleTitle">Tesla Cybertruck Cyberbeast</span>
+        </div>
+        <div class="top-badges">
+          <button id="btnSpecs" class="chip-btn" type="button">規格</button>
+          <button id="btnReset" class="chip-btn" type="button">重置</button>
+          <button id="btnFullscreen" class="chip-btn" type="button" aria-label="切換全螢幕">全螢幕</button>
+        </div>
+      </div>
+      <div class="vehicle-tabs" id="vehicleTabs" role="tablist" aria-label="選擇車型"></div>
+      <div class="sub-info" id="vehicleSub"></div>
+      <!-- Top Quick Tools Row (Showcase, X-ray, Explode, Light) -->
+      <div id="topRightTools" class="top-right-tools" aria-label="快捷工具">
+        <button id="btnShowcaseTop" class="tr-btn tr-btn-primary" type="button">一鍵展示</button>
+        <button id="btnXrayTop" class="tr-btn" type="button">X 光透視</button>
+        <button id="btnExplodeTop" class="tr-btn" type="button">爆炸拆解</button>
+        <button id="btnLightTop" class="tr-btn" type="button">調光</button>
+      </div>
+    </header>
+
+    <!-- Auto Showcase HUD -->
+    <div id="showcaseHud" class="showcase-hud hidden" aria-live="polite">
+      <div class="sh-head">
+        <div class="sh-title-wrap">
+          <span id="shIndex" class="sh-index">1/10</span>
+          <span id="shTitle" class="sh-title">360° 全景環繞</span>
+        </div>
+        <div class="sh-controls">
+          <button id="shPrev" class="sh-btn" type="button" title="上一段">‹</button>
+          <button id="shPause" class="sh-btn" type="button">暫停</button>
+          <button id="shNext" class="sh-btn" type="button" title="下一段">›</button>
+          <button id="shStop" class="sh-btn sh-btn-stop" type="button">結束</button>
+        </div>
+      </div>
+      <div id="shDesc" class="sh-desc"></div>
+      <div class="sh-progress-track">
+        <div id="shProgressBar" class="sh-progress-fill"></div>
+      </div>
+    </div>
+
+    <!-- Cybertruck Air Suspension Bar -->
+    <div id="suspBar" class="susp-bar hidden">
+      <div class="susp-head">
+        <span>氣壓懸吊</span>
+        <span id="suspAngles" class="susp-angles">29.5° / 16.5° / 18.8°</span>
+      </div>
+      <div id="suspBtns" class="susp-btns"></div>
+    </div>
+
+    <!-- Explode Slider Bar -->
+    <div id="explodeBar" class="explode-bar hidden">
+      <span>爆炸拆解</span>
+      <input id="explodeRange" type="range" min="0" max="100" value="0" />
+      <span id="explodeVal">0%</span>
+    </div>
+
+    <!-- Ambient Color Picker Bar -->
+    <div id="ambientBar" class="ambient-bar hidden">
+      <div class="bar-head">
+        <span>氛圍燈</span>
+        <div class="ambient-head-right">
+          <span id="ambientName" class="bar-meta">冰藍 · 恆亮</span>
+          <button id="btnAmbientToggle" class="ambient-toggle active" type="button">開</button>
+        </div>
+      </div>
+      <div class="paint-row">
+        <div id="ambientSwatches" class="swatches paint-swatches"></div>
+        <label class="custom-color-wrap" title="自訂氛圍燈顏色">
+          <input id="ambientCustom" type="color" value="#38bdf8" />
+          <span>自訂</span>
+        </label>
+      </div>
+      <div id="ambientModes" class="ambient-modes"></div>
+      <div class="ambient-slider-row">
+        <span class="ambient-slider-lbl">強度</span>
+        <input id="ambientRange" type="range" min="20" max="300" value="160" />
+        <span id="ambientVal" class="bar-meta ambient-val">160%</span>
+      </div>
+    </div>
+
+    <!-- Body Paint Color Picker Bar -->
+    <div id="paintBar" class="paint-bar hidden">
+      <div class="bar-head">
+        <span>車身顏色</span>
+        <span id="paintName" class="bar-meta">原廠原色</span>
+      </div>
+      <div class="paint-row">
+        <div id="paintSwatches" class="swatches paint-swatches"></div>
+        <label class="custom-color-wrap" title="自訂顏色">
+          <input id="paintCustom" type="color" value="#3b82f6" />
+          <span>自訂</span>
+        </label>
+      </div>
+    </div>
+
+    <!-- Studio Lighting Control Bar -->
+    <div id="lightBar" class="light-bar hidden">
+      <div class="bar-head">
+        <span>燈光亮度</span>
+        <span id="lightVal" class="bar-meta">115%</span>
+      </div>
+      <div class="light-slider-row">
+        <span class="light-icon">☀</span>
+        <input id="lightRange" type="range" min="50" max="220" value="115" />
+      </div>
+      <div id="lightPresets" class="light-presets"></div>
+    </div>
+
+    <!-- Selected Part Floating Card -->
+    <aside id="partCard" class="part-card hidden" aria-live="polite">
+      <div class="part-card-head">
+        <div>
+          <div id="partZh" class="part-zh"></div>
+          <div id="partEn" class="part-en"></div>
+        </div>
+        <button id="btnCloseCard" class="icon-close" type="button" aria-label="關閉">✕</button>
+      </div>
+      <div class="part-tags">
+        <span id="partCat" class="tag"></span>
+        <span id="partSrc" class="tag"></span>
+        <span id="partMat" class="tag tag-dim"></span>
+      </div>
+      <p id="partDesc" class="part-desc"></p>
+      <div class="part-actions">
+        <button id="btnFocusPart" class="mini-btn" type="button">聚焦</button>
+        <button id="btnIsolatePart" class="mini-btn" type="button">隔離檢視</button>
+      </div>
+    </aside>
+
+    <!-- Bottom Quick Controls -->
+    <nav class="action-bar" id="actionBar" aria-label="互動控制"></nav>
+
+    <!-- Parts Drawer -->
+    <section id="drawer" class="drawer hidden" aria-label="零件清單">
+      <div class="drawer-head">
+        <div>
+          <div class="drawer-title">零件清單 <span id="drawerCount" class="drawer-count"></span></div>
+          <div id="drawerStats" class="drawer-stats"></div>
+        </div>
+        <button id="btnCloseDrawer" class="icon-close" type="button" aria-label="關閉清單">✕</button>
+      </div>
+      <div class="drawer-search-row">
+        <input id="searchInput" class="search-input" type="search" placeholder="搜尋中文 / 英文 / ID（例：4680、鷹翼門）" />
+      </div>
+      <div id="catTabs" class="cat-tabs"></div>
+      <div id="srcTabs" class="src-tabs"></div>
+      <div id="partsList" class="parts-list"></div>
+    </section>
+
+    <!-- Specs Modal -->
+    <div id="specsModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="specsTitle">
+      <div class="modal-backdrop" id="specsBackdrop"></div>
+      <div class="modal-box">
+        <div class="modal-head">
+          <h2 id="specsTitle">車款規格與還原說明</h2>
+          <button id="btnCloseSpecs" class="icon-close" type="button" aria-label="關閉">✕</button>
+        </div>
+        <div id="specsBody" class="modal-body"></div>
+      </div>
+    </div>
+  </div>
+  <script>/*__INLINE_JS__*/</script>
+</body>
+</html>
